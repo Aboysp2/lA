@@ -2,14 +2,17 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#60508E" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="لاباركوه انجلش" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="description" content="لاباركوه انجلش — تعلّم أهم 600 كلمة إنجليزية عبر 5 ألعاب بصرية تفاعلية مع ترجمة عربية اختيارية أسفل الكلمة ونطق صوتي." />
+  <meta name="description" content="لاباركوه انجلش — تعلّم أهم 600 كلمة إنجليزية عبر 5 ألعاب بصرية تفاعلية مع كتابة الكلمة العربية داخل المربعات عند غياب صورة مطابقة." />
   <title>لاباركوه انجلش | Labarcoh English</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Ccircle cx='64' cy='64' r='56'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23c)'%3E%3Crect x='0' y='0' width='44' height='128' fill='%230E4D92'/%3E%3Crect x='44' y='0' width='40' height='128' fill='%23F7D117'/%3E%3Crect x='84' y='0' width='44' height='128' fill='%23C8102E'/%3E%3C/g%3E%3Ccircle cx='64' cy='64' r='56' fill='none' stroke='%23D9B45A' stroke-width='10'/%3E%3Ccircle cx='64' cy='64' r='58' fill='none' stroke='%23211B33' stroke-width='4'/%3E%3Ctext x='64' y='80' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='50' fill='%23FFFFFF' stroke='%23211B33' stroke-width='3' paint-order='stroke'%3ELE%3C/text%3E%3C/svg%3E" />
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' fill='%2360508E'/%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Ccircle cx='90' cy='90' r='68'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23c)'%3E%3Crect x='20' y='20' width='48' height='140' fill='%230E4D92'/%3E%3Crect x='68' y='20' width='44' height='140' fill='%23F7D117'/%3E%3Crect x='112' y='20' width='48' height='140' fill='%23C8102E'/%3E%3C/g%3E%3Ccircle cx='90' cy='90' r='68' fill='none' stroke='%23D9B45A' stroke-width='11'/%3E%3Ctext x='90' y='110' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='58' fill='%23FFFFFF' stroke='%23211B33' stroke-width='3.5' paint-order='stroke'%3ELE%3C/text%3E%3C/svg%3E" />
+  <!-- اختياري: يمكنك استبدال الرابطين التاليين بقيم href الأصلية من السطرين 11 و12 في ملفك الأصلي -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2360508E' stroke='%23F4C95D' stroke-width='4'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-size='26' font-weight='900' fill='%23F6F3DC' font-family='Arial'%3ELE%3C/text%3E%3C/svg%3E" />
+  <!-- لـ Safari على iOS يُفضَّل وضع رابط PNG بقياس 180×180 أو قيمة href الأصلية من السطر 12 -->
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' fill='%2360508E'/%3E%3Ccircle cx='90' cy='90' r='70' fill='%23211B33' stroke='%23F4C95D' stroke-width='8'/%3E%3Ctext x='90' y='112' text-anchor='middle' font-size='64' font-weight='900' fill='%23F6F3DC' font-family='Arial'%3ELE%3C/text%3E%3C/svg%3E" />
   <style>
     :root {
       --bg-home: #60508E;
@@ -29,39 +32,18 @@
       --font-en: "Nunito", "Fredoka", "Trebuchet MS", "Segoe UI", Arial, sans-serif;
     }
 
-    * {
-      box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent;
-    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 
     html, body {
-      margin: 0;
-      padding: 0;
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-      font-family: var(--font-ar);
-      background: var(--bg-home);
-      color: var(--ink);
+      margin: 0; padding: 0; width: 100%; height: 100%;
+      overflow: hidden; font-family: var(--font-ar);
+      background: var(--bg-home); color: var(--ink);
       user-select: none;
     }
 
-    button {
-      touch-action: manipulation;
-      font-family: inherit;
-    }
+    button { touch-action: manipulation; font-family: inherit; }
 
-    button:focus-visible {
-      outline: 3px solid var(--gold);
-      outline-offset: 2px;
-    }
-
-    .screen {
-      position: fixed;
-      inset: 0;
-      display: none;
-      flex-direction: column;
-    }
+    .screen { position: fixed; inset: 0; display: none; flex-direction: column; }
     .screen.active { display: flex; }
     .hidden { display: none !important; }
 
@@ -71,801 +53,394 @@
         radial-gradient(circle at 20% 15%, rgba(255,255,255,0.08), transparent 40%),
         radial-gradient(circle at 80% 85%, rgba(244,201,93,0.10), transparent 45%),
         var(--bg-home);
-      align-items: center;
-      justify-content: center;
-      padding: max(20px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left));
-      overflow-y: auto;
+      align-items: center; justify-content: center;
+      padding: 20px; overflow-y: auto;
     }
-
     .home-inner {
-      width: 100%;
-      max-width: 780px;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 12px;
+      width: 100%; max-width: 780px; text-align: center;
+      display: flex; flex-direction: column; align-items: center; gap: 12px;
     }
-
     .logo-wrap {
-      width: 136px;
-      height: 136px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.35));
+      width: 132px; height: 132px; display: flex;
+      align-items: center; justify-content: center;
+      filter: drop-shadow(0 12px 24px rgba(0,0,0,0.35));
       animation: floaty 4s ease-in-out infinite;
     }
-
-    .brand-logo {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      border-radius: 50%;
+    .brand-logo { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+    .logo-fallback {
+      display: flex; width: 126px; height: 126px; border-radius: 50%;
+      background: linear-gradient(90deg, #0E4D92 33%, #F7D117 33% 66%, #C8102E 66%);
+      border: 6px solid #D9B45A; color: #fff;
+      align-items: center; justify-content: center;
+      font-family: var(--font-en); font-size: 2.6rem; font-weight: 900;
+      text-shadow: 0 3px 0 var(--ink);
     }
-
-    @keyframes floaty {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-6px); }
-    }
+    @keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
 
     .brand-title {
-      margin: 4px 0 0;
-      font-size: clamp(2.1rem, 6vw, 3.8rem);
-      font-weight: 900;
-      color: var(--cream);
-      line-height: 1.15;
-      text-shadow:
-        -3px -3px 0 var(--ink), 3px -3px 0 var(--ink),
-        -3px  3px 0 var(--ink), 3px  3px 0 var(--ink),
-         0px  7px 0 var(--ink);
+      margin: 4px 0 0; font-size: clamp(2.1rem, 6vw, 3.8rem); font-weight: 900;
+      color: var(--cream); line-height: 1.15;
+      text-shadow: -3px -3px 0 var(--ink), 3px -3px 0 var(--ink), -3px 3px 0 var(--ink), 3px 3px 0 var(--ink), 0 7px 0 var(--ink);
     }
-
     .brand-subtitle {
-      margin: -4px 0 0;
-      font-family: var(--font-en);
-      font-size: clamp(1rem, 2.6vw, 1.35rem);
-      font-weight: 800;
-      color: var(--gold);
-      letter-spacing: 0.08em;
-      text-shadow: 0 2px 0 var(--ink);
+      margin: -4px 0 0; font-family: var(--font-en);
+      font-size: clamp(1rem, 2.6vw, 1.35rem); font-weight: 800;
+      color: var(--gold); letter-spacing: 0.08em; text-shadow: 0 2px 0 var(--ink);
     }
+    .home-meta { margin: 2px 0 8px; color: #fff; font-weight: 700; font-size: clamp(0.9rem, 2.4vw, 1.05rem); opacity: 0.95; }
 
-    .home-meta {
-      margin: 2px 0 8px;
-      color: #FFFFFF;
-      font-weight: 700;
-      font-size: clamp(0.9rem, 2.4vw, 1.05rem);
-      opacity: 0.95;
-    }
-
-    .home-pills {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-      max-width: 680px;
-    }
-
+    .home-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 680px; }
     .pill-btn {
-      border: none;
-      background: var(--ink);
-      color: #FFFFFF;
-      font-weight: 700;
-      font-size: 0.92rem;
-      padding: 9px 18px;
-      border-radius: 999px;
-      cursor: pointer;
+      border: none; background: var(--ink); color: #fff;
+      font-weight: 700; font-size: 0.92rem; padding: 9px 18px;
+      border-radius: 999px; cursor: pointer;
       box-shadow: 0 4px 0 rgba(0,0,0,0.28);
       transition: transform 0.12s ease, background 0.15s ease;
     }
     .pill-btn:hover { transform: translateY(-2px); background: #2D2545; }
     .pill-btn:active { transform: translateY(1px); }
-    .pill-btn[aria-pressed="true"] {
-      background: var(--gold);
-      color: var(--ink);
-    }
+    .pill-btn[aria-pressed="true"] { background: var(--gold); color: var(--ink); }
     .pill-btn.danger { background: var(--err); color: #fff; }
-    .pill-btn.danger:hover { background: #c93d4d; }
 
     .play-btn {
-      margin-top: 10px;
-      border: 3px solid var(--gold);
-      background: var(--ink);
-      color: var(--cream);
-      font-weight: 900;
-      font-size: clamp(1.3rem, 3.5vw, 1.85rem);
-      padding: 14px 52px;
-      border-radius: 999px;
-      cursor: pointer;
+      margin-top: 10px; border: 3px solid var(--gold); background: var(--ink);
+      color: var(--cream); font-weight: 900; font-size: clamp(1.3rem, 3.5vw, 1.85rem);
+      padding: 14px 52px; border-radius: 999px; cursor: pointer;
       box-shadow: 0 8px 0 rgba(0,0,0,0.32);
       transition: transform 0.14s ease, background 0.15s ease;
     }
     .play-btn:hover { transform: translateY(-3px) scale(1.03); background: #2C2444; }
     .play-btn:active { transform: translateY(2px) scale(0.98); }
-
-    .home-hint {
-      margin: 8px 0 0;
-      font-size: 0.84rem;
-      color: rgba(255,255,255,0.86);
-    }
+    .home-hint { margin: 8px 0 0; font-size: 0.84rem; color: rgba(255,255,255,0.85); }
 
     /* ================= شاشة اللعب ================= */
     .game-screen { position: fixed; inset: 0; overflow: hidden; }
-
     .quad-board {
-      position: absolute;
-      inset: 0;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      grid-template-rows: 1fr 1fr;
+      position: absolute; inset: 0;
+      display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr;
     }
-
     .quad {
-      border: none;
-      margin: 0;
-      padding: 58px 16px 26px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      cursor: pointer;
-      overflow: hidden;
+      border: none; margin: 0; padding: 66px 18px 60px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      position: relative; cursor: pointer; overflow: hidden;
       transition: filter 0.18s ease, transform 0.16s ease, opacity 0.2s ease;
     }
-    .quad.q0, .quad.q1 { padding-top: 76px; padding-bottom: 58px; }
-    .quad.q2, .quad.q3 { padding-top: 58px; padding-bottom: 66px; }
-
     .quad.q0 { background: var(--q0); }
     .quad.q1 { background: var(--q1); }
     .quad.q2 { background: var(--q2); }
     .quad.q3 { background: var(--q3); }
-
     .quad:hover { filter: brightness(1.06); }
     .quad:active { filter: brightness(0.95); }
+    .quad:focus-visible { outline: 4px solid #fff; outline-offset: -8px; z-index: 3; }
 
     .quad .visual-wrap {
-      width: min(40vw, 200px);
-      height: min(26vh, 185px);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      width: min(44vw, 210px); height: min(26vh, 195px);
+      display: flex; align-items: center; justify-content: center;
       transition: transform 0.18s ease;
     }
     .quad:hover .visual-wrap { transform: scale(1.06); }
 
     .emoji-sticker {
-      font-size: clamp(3.3rem, 11.5vw, 6.8rem);
-      line-height: 1;
-      filter: drop-shadow(0 6px 0 rgba(33, 27, 51, 0.22));
+      font-size: clamp(3.6rem, 12vw, 7.2rem); line-height: 1;
+      filter: drop-shadow(0 6px 0 rgba(33,27,51,0.22));
     }
-
     .svg-art {
-      width: 100%;
-      height: 100%;
-      max-width: 195px;
-      max-height: 170px;
-      filter: drop-shadow(0 6px 0 rgba(33, 27, 51, 0.18));
+      width: 100%; height: 100%; max-width: 205px; max-height: 180px;
+      filter: drop-shadow(0 6px 0 rgba(33,27,51,0.18));
     }
 
     .quad-word-en {
-      font-family: var(--font-en);
-      font-size: clamp(1.35rem, 4.6vw, 2.95rem);
-      font-weight: 900;
-      color: #FFFFFF;
-      line-height: 1.15;
-      text-align: center;
-      max-width: 100%;
-      overflow-wrap: break-word;
-      text-shadow:
-        -2px -2px 0 var(--ink), 2px -2px 0 var(--ink),
-        -2px  2px 0 var(--ink), 2px  2px 0 var(--ink),
-         0px  5px 0 var(--ink);
+      font-family: var(--font-en); font-size: clamp(1.55rem, 4.8vw, 3rem);
+      font-weight: 900; color: #fff; line-height: 1.1; text-align: center;
+      overflow-wrap: break-word; max-width: 92%;
+      text-shadow: -2px -2px 0 var(--ink), 2px -2px 0 var(--ink), -2px 2px 0 var(--ink), 2px 2px 0 var(--ink), 0 5px 0 var(--ink);
     }
-    .quad-word-en.long-word {
-      font-size: clamp(1.08rem, 3.6vw, 2.35rem);
-    }
-
     .quad-word-ar {
-      margin-top: 8px;
-      background: rgba(33, 27, 51, 0.90);
-      color: var(--cream);
-      padding: 4px 14px;
-      border-radius: 999px;
-      font-size: clamp(0.88rem, 2.3vw, 1.18rem);
-      font-weight: 800;
-      max-width: 96%;
-      text-align: center;
+      margin-top: 8px; background: rgba(33,27,51,0.9); color: var(--cream);
+      padding: 4px 14px; border-radius: 999px;
+      font-size: clamp(0.9rem, 2.4vw, 1.15rem); font-weight: 800;
+    }
+    .quad-fallback-ar {
+      display: inline-block; max-width: 92%; text-align: center;
+      font-family: var(--font-ar); font-size: clamp(1.3rem, 4.3vw, 2.45rem);
+      font-weight: 900; line-height: 1.3; color: #fff;
+      background: rgba(33,27,51,0.88); border: 3px solid var(--cream);
+      padding: 10px 20px; border-radius: 20px;
+      box-shadow: 0 6px 0 rgba(33,27,51,0.34);
+      overflow-wrap: break-word;
     }
 
     .quad-key {
-      position: absolute;
-      top: 82px;
-      inset-inline-start: 14px;
-      font-family: var(--font-en);
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: rgba(33, 27, 51, 0.72);
-      background: rgba(255,255,255,0.58);
-      border-radius: 8px;
-      padding: 2px 7px;
-      pointer-events: none;
+      position: absolute; top: 64px; left: 14px;
+      font-family: var(--font-en); font-size: 0.78rem; font-weight: 800;
+      color: rgba(33,27,51,0.7); background: rgba(255,255,255,0.58);
+      border-radius: 8px; padding: 2px 7px; pointer-events: none;
     }
-    .quad.q1 .quad-key, .quad.q3 .quad-key {
-      inset-inline-start: auto;
-      inset-inline-end: 14px;
-    }
-    .quad.q2 .quad-key, .quad.q3 .quad-key {
-      top: auto;
-      bottom: 62px;
-    }
+    .quad.q2 .quad-key, .quad.q3 .quad-key { top: auto; bottom: 58px; }
+    .quad.q1 .quad-key, .quad.q3 .quad-key { left: auto; right: 14px; }
 
-    .quad.wrong {
-      animation: shake 0.36s ease;
-      opacity: 0.42;
-      filter: grayscale(0.75);
-      pointer-events: none;
-    }
-
-    .quad.correct {
-      animation: popOk 0.42s ease;
-      box-shadow: inset 0 0 0 10px var(--ok);
-      z-index: 2;
-    }
-
-    @keyframes shake {
-      0%, 100% { transform: translateX(0); }
-      20% { transform: translateX(-10px); }
-      45% { transform: translateX(10px); }
-      70% { transform: translateX(-6px); }
-    }
-
-    @keyframes popOk {
-      0% { transform: scale(1); }
-      40% { transform: scale(1.04); }
-      100% { transform: scale(1); }
-    }
+    .quad.wrong { animation: shake 0.36s ease; opacity: 0.42; filter: grayscale(0.75); pointer-events: none; }
+    .quad.correct { animation: popOk 0.42s ease; box-shadow: inset 0 0 0 10px var(--ok); z-index: 2; }
+    @keyframes shake { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-10px); } 45% { transform: translateX(10px); } 70% { transform: translateX(-6px); } }
+    @keyframes popOk { 0% { transform: scale(1); } 40% { transform: scale(1.04); } 100% { transform: scale(1); } }
 
     /* ================= الشريط العلوي والسفلي ================= */
     .game-top {
-      position: fixed;
-      top: 0;
-      inset-inline: 0;
-      padding: max(10px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) 6px max(14px, env(safe-area-inset-left));
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 8px;
-      pointer-events: none;
-      z-index: 15;
+      position: fixed; top: 0; inset-inline: 0; padding: 10px 14px;
+      display: flex; justify-content: space-between; align-items: flex-start;
+      gap: 8px; pointer-events: none; z-index: 15;
     }
     .game-top > * { pointer-events: auto; }
-
-    .top-right-group, .bottom-group {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .top-right-group, .bottom-group { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
 
     .icon-badge {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      border: 3px solid var(--ink);
-      background: #FFFFFF;
-      color: var(--ink);
-      font-size: 1.25rem;
-      font-weight: 900;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      width: 40px; height: 40px; border-radius: 50%;
+      border: 3px solid var(--ink); background: #fff; color: var(--ink);
+      font-size: 1.2rem; font-weight: 900; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
       box-shadow: 0 3px 0 rgba(33,27,51,0.28);
     }
-
     .hud-chip {
-      border: 2.5px solid var(--ink);
-      background: rgba(255, 255, 255, 0.93);
-      color: var(--ink);
-      font-weight: 800;
-      font-size: 0.88rem;
-      padding: 6px 13px;
-      border-radius: 999px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+      border: 2.5px solid var(--ink); background: rgba(255,255,255,0.92);
+      color: var(--ink); font-weight: 800; font-size: 0.86rem;
+      padding: 6px 12px; border-radius: 999px; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px;
       box-shadow: 0 3px 0 rgba(33,27,51,0.22);
       transition: transform 0.12s ease;
     }
     .hud-chip:hover { transform: translateY(-1px); }
     .subtle-chip { background: rgba(255,255,255,0.82); }
-
     .mode-dot {
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      background: var(--ink);
-      color: #fff;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--font-en);
-      font-size: 0.82rem;
+      width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: #fff;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: var(--font-en); font-size: 0.8rem;
     }
-
-    .trans-toggle[aria-pressed="true"] {
-      background: var(--gold);
-      color: var(--ink);
-    }
+    .trans-toggle[aria-pressed="true"] { background: var(--gold); color: var(--ink); }
 
     .score-box {
-      text-align: left;
-      background: rgba(255, 255, 255, 0.34);
-      backdrop-filter: blur(4px);
-      padding: 4px 12px;
-      border-radius: 14px;
-      border: 2px solid rgba(33,27,51,0.24);
-      flex-shrink: 0;
+      text-align: left; background: rgba(255,255,255,0.42);
+      backdrop-filter: blur(4px); padding: 4px 11px; border-radius: 14px;
+      border: 2px solid rgba(33,27,51,0.28); flex-shrink: 0;
     }
-
-    .score-main {
-      font-family: var(--font-en);
-      font-size: clamp(1.7rem, 3.8vw, 2.5rem);
-      font-weight: 900;
-      color: var(--ink);
-      line-height: 1;
-    }
-
-    .score-sub {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      justify-content: flex-end;
-      font-family: var(--font-en);
-      font-weight: 800;
-      font-size: 0.86rem;
-      color: var(--ink);
-    }
-
-    .streak-star { color: #B46A00; }
-    .mastered-mini {
-      background: rgba(33,27,51,0.86);
-      color: #fff;
-      padding: 1px 6px;
-      border-radius: 999px;
-      font-size: 0.72rem;
-    }
+    .score-main { font-family: var(--font-en); font-size: clamp(1.6rem, 3.8vw, 2.5rem); font-weight: 900; color: var(--ink); line-height: 1; }
+    .score-sub { display: flex; align-items: center; gap: 5px; justify-content: flex-end; font-family: var(--font-en); font-weight: 800; font-size: 0.86rem; color: var(--ink); }
+    .streak-star { color: #B86B00; }
+    .mastered-mini { background: rgba(33,27,51,0.86); color: #fff; padding: 1px 6px; border-radius: 999px; font-size: 0.72rem; }
 
     .game-bottom {
-      position: fixed;
-      bottom: 0;
-      inset-inline: 0;
-      padding: 6px max(14px, env(safe-area-inset-right)) max(10px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      pointer-events: none;
-      z-index: 15;
+      position: fixed; bottom: 0; inset-inline: 0; padding: 9px 14px;
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 8px; flex-wrap: wrap; pointer-events: none; z-index: 15;
     }
     .game-bottom > * { pointer-events: auto; }
-
     .save-badge {
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--ink);
-      background: rgba(255,255,255,0.74);
-      padding: 4px 10px;
-      border-radius: 999px;
+      font-size: 0.76rem; font-weight: 800; color: var(--ink);
+      background: rgba(255,255,255,0.72); padding: 4px 10px; border-radius: 999px;
     }
 
     /* ================= الكلمة المركزية والترجمة ================= */
     .center-stage {
-      position: fixed;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      z-index: 12;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 6px;
-      pointer-events: none;
-      max-width: 92vw;
-      padding: 0 8px;
+      position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      z-index: 12; display: flex; flex-direction: column; align-items: center;
+      gap: 6px; pointer-events: none; max-width: 92vw;
     }
     .center-stage > * { pointer-events: auto; }
-
     .center-trigger {
-      border: none;
-      background: transparent;
-      cursor: pointer;
-      padding: 4px 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      max-width: 92vw;
+      border: none; background: transparent; cursor: pointer; padding: 4px 12px;
+      display: flex; align-items: center; justify-content: center;
       transition: transform 0.14s ease;
     }
     .center-trigger:hover { transform: scale(1.06); }
     .center-trigger:active { transform: scale(0.95); }
 
     .center-word {
-      font-family: var(--font-en);
-      font-size: clamp(2.1rem, 7.6vw, 4.9rem);
-      font-weight: 900;
-      color: #FFFFFF;
-      line-height: 1.05;
-      text-align: center;
-      max-width: 90vw;
-      overflow-wrap: break-word;
-      text-shadow:
-        -3px -3px 0 var(--ink), 3px -3px 0 var(--ink),
-        -3px  3px 0 var(--ink), 3px  3px 0 var(--ink),
-         0px -3px 0 var(--ink), 0px  3px 0 var(--ink),
-        -3px  0px 0 var(--ink), 3px  0px 0 var(--ink),
-         0px  7px 0 var(--ink);
+      font-family: var(--font-en); font-size: clamp(2.3rem, 8vw, 4.9rem);
+      font-weight: 900; color: #fff; line-height: 1;
+      text-shadow: -3px -3px 0 var(--ink), 3px -3px 0 var(--ink), -3px 3px 0 var(--ink), 3px 3px 0 var(--ink), 0 -3px 0 var(--ink), 0 3px 0 var(--ink), -3px 0 0 var(--ink), 3px 0 0 var(--ink), 0 7px 0 var(--ink);
     }
-    .center-word.long-word {
-      font-size: clamp(1.65rem, 6vw, 3.85rem);
-    }
-
     .center-pic-badge {
-      width: min(26vw, 24vh, 172px);
-      height: min(26vw, 24vh, 172px);
-      min-width: 108px;
-      min-height: 108px;
-      border-radius: 28px;
-      background: #FFFFFF;
-      border: 5px solid var(--ink);
+      width: clamp(112px, 26vw, 174px); height: clamp(112px, 26vw, 174px);
+      border-radius: 28px; background: #fff; border: 5px solid var(--ink);
       box-shadow: 0 10px 0 rgba(33,27,51,0.32);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 12px;
+      display: flex; align-items: center; justify-content: center; padding: 12px;
     }
-    .center-pic-badge .emoji-sticker {
-      font-size: clamp(3rem, 12vw, 5.2rem);
+    .center-ar-badge {
+      min-width: clamp(148px, 38vw, 240px); max-width: 82vw;
+      padding: 14px 24px; border-radius: 24px;
+      background: var(--cream); color: var(--ink);
+      border: 5px solid var(--ink); box-shadow: 0 9px 0 rgba(33,27,51,0.35);
+      font-family: var(--font-ar); font-size: clamp(1.45rem, 4.6vw, 2.4rem);
+      font-weight: 900; line-height: 1.25; text-align: center;
     }
-    .center-pic-badge .svg-art {
-      max-width: 100%;
-      max-height: 100%;
-    }
-
     .center-audio-btn {
-      width: min(24vw, 22vh, 128px);
-      height: min(24vw, 22vh, 128px);
-      min-width: 88px;
-      min-height: 88px;
-      border-radius: 50%;
-      background: var(--gold);
-      border: 5px solid var(--ink);
-      box-shadow: 0 8px 0 var(--ink);
-      font-size: clamp(2.4rem, 6.5vw, 3.8rem);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      width: clamp(88px, 20vw, 126px); height: clamp(88px, 20vw, 126px);
+      border-radius: 50%; background: var(--gold); border: 5px solid var(--ink);
+      box-shadow: 0 8px 0 var(--ink); font-size: clamp(2.4rem, 6.5vw, 3.8rem);
+      display: flex; align-items: center; justify-content: center;
     }
-
     .center-translation {
-      background: var(--ink);
-      color: var(--cream);
-      border: 2.5px solid var(--gold);
-      border-radius: 999px;
-      padding: 5px 20px;
-      font-size: clamp(0.98rem, 3vw, 1.38rem);
-      font-weight: 800;
-      box-shadow: 0 5px 14px rgba(0,0,0,0.28);
-      animation: fadeUp 0.2s ease;
-      text-align: center;
+      background: var(--ink); color: var(--cream);
+      border: 2.5px solid var(--gold); border-radius: 999px;
+      padding: 5px 18px; font-size: clamp(1rem, 3vw, 1.38rem); font-weight: 800;
+      box-shadow: 0 5px 14px rgba(0,0,0,0.28); animation: fadeUp 0.2s ease;
     }
-
+    .center-subhint {
+      background: rgba(33,27,51,0.82); color: var(--gold);
+      border-radius: 999px; padding: 3px 13px;
+      font-size: 0.78rem; font-weight: 800;
+    }
     .peek-btn {
-      border: 2px solid var(--ink);
-      background: rgba(255,255,255,0.94);
-      color: var(--ink);
-      font-weight: 800;
-      font-size: 0.78rem;
-      padding: 4px 13px;
-      border-radius: 999px;
-      cursor: pointer;
-      box-shadow: 0 2px 0 rgba(33,27,51,0.22);
+      border: 2px solid var(--ink); background: rgba(255,255,255,0.94); color: var(--ink);
+      font-weight: 800; font-size: 0.78rem; padding: 3px 12px;
+      border-radius: 999px; cursor: pointer; box-shadow: 0 2px 0 rgba(33,27,51,0.22);
     }
-
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
 
     /* ================= نمط التهجئة ================= */
     .spell-board {
-      position: absolute;
-      inset: 0;
+      position: absolute; inset: 0;
       background: linear-gradient(160deg, #60508E 0%, #463A6D 100%);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 16px;
-      padding: 82px 14px 76px;
-      overflow-y: auto;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 16px; padding: 72px 16px 76px; overflow-y: auto;
     }
-
-    .spell-visual-wrap {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 10px;
-    }
-
+    .spell-visual-wrap { display: flex; flex-direction: column; align-items: center; gap: 10px; }
     .spell-visual {
-      width: min(38vw, 24vh, 158px);
-      height: min(38vw, 24vh, 158px);
-      min-width: 112px;
-      min-height: 112px;
-      border-radius: 30px;
-      border: 5px solid var(--ink);
-      background: var(--q3);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 12px;
-      cursor: pointer;
-      box-shadow: 0 9px 0 var(--ink);
+      position: relative; min-width: 158px; min-height: 148px; max-width: 88vw;
+      padding: 14px 20px; border-radius: 30px; border: 5px solid var(--ink);
+      background: var(--q3); display: flex; align-items: center; justify-content: center;
+      cursor: pointer; box-shadow: 0 9px 0 var(--ink);
     }
-    .spell-visual .emoji-sticker {
-      font-size: clamp(3rem, 11vw, 4.9rem);
+    .spell-ar-fallback {
+      font-family: var(--font-ar); font-size: clamp(1.5rem, 5vw, 2.3rem);
+      font-weight: 900; color: var(--ink); text-align: center; line-height: 1.3;
     }
-    .spell-visual .svg-art {
-      max-width: 100%;
-      max-height: 100%;
+    .spell-audio-tag {
+      position: absolute; bottom: -10px; inset-inline-end: -10px;
+      width: 34px; height: 34px; border-radius: 50%;
+      background: var(--gold); border: 3px solid var(--ink);
+      font-size: 1rem; display: flex; align-items: center; justify-content: center;
     }
-
-    .spell-slots {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 6px;
-      max-width: 96vw;
-    }
-
+    .spell-slots { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 94vw; }
     .spell-slot {
-      min-width: 40px;
-      height: 48px;
-      border-radius: 12px;
-      border: 3px solid var(--ink);
-      background: #FFFFFF;
-      font-family: var(--font-en);
-      font-size: 1.55rem;
-      font-weight: 900;
-      color: var(--ink);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 4px 0 var(--ink);
-      text-transform: uppercase;
-      cursor: pointer;
-      padding: 0 6px;
+      min-width: 44px; height: 52px; border-radius: 12px; border: 3px solid var(--ink);
+      background: #fff; font-family: var(--font-en); font-size: 1.7rem; font-weight: 900;
+      color: var(--ink); display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 0 var(--ink); text-transform: uppercase; cursor: pointer;
     }
-    .spell-slot.sep {
-      background: transparent;
-      border: none;
-      box-shadow: none;
-      color: var(--cream);
-      min-width: 18px;
-      cursor: default;
-      padding: 0;
-    }
+    .spell-slot.sep { background: transparent; border: none; box-shadow: none; color: var(--cream); min-width: 20px; cursor: default; }
     .spell-slot.filled { background: var(--gold); }
     .spell-slot.right { background: var(--ok); color: #fff; }
     .spell-slot.wrong { background: var(--err); color: #fff; animation: shake 0.35s ease; }
 
-    .spell-bank {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 7px;
-      max-width: 580px;
-    }
-
+    .spell-bank { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 580px; }
     .letter-tile {
-      width: 46px;
-      height: 50px;
-      border-radius: 12px;
-      border: 3px solid var(--ink);
-      background: var(--q0);
-      color: var(--ink);
-      font-family: var(--font-en);
-      font-size: 1.45rem;
-      font-weight: 900;
-      cursor: pointer;
-      box-shadow: 0 4px 0 var(--ink);
-      text-transform: uppercase;
-      transition: transform 0.1s ease, opacity 0.15s ease;
+      width: 48px; height: 52px; border-radius: 12px; border: 3px solid var(--ink);
+      background: var(--q0); color: var(--ink); font-family: var(--font-en);
+      font-size: 1.5rem; font-weight: 900; cursor: pointer; box-shadow: 0 4px 0 var(--ink);
+      text-transform: uppercase; transition: transform 0.1s ease, opacity 0.15s ease;
     }
-    .letter-tile:hover { transform: translateY(-2px); }
-    .letter-tile:disabled { opacity: 0.28; cursor: default; transform: none; }
-
+    .letter-tile:hover:not(:disabled) { transform: translateY(-2px); }
+    .letter-tile:disabled { opacity: 0.25; cursor: default; transform: none; }
     .spell-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
 
-    /* ================= الإشعار والنوافذ ================= */
+    /* ================= التنبيه العائم والنوافذ ================= */
     .toast-pop {
-      position: fixed;
-      top: 20%;
-      left: 50%;
-      transform: translateX(-50%);
-      background: var(--ink);
-      color: var(--gold);
-      border: 3px solid var(--gold);
-      padding: 8px 22px;
-      border-radius: 999px;
-      font-weight: 900;
-      font-size: 1.15rem;
-      z-index: 40;
-      pointer-events: none;
-      white-space: nowrap;
-      animation: popToast 0.95s ease forwards;
+      position: fixed; top: 18%; left: 50%; transform: translateX(-50%);
+      background: var(--ink); color: var(--gold); border: 3px solid var(--gold);
+      padding: 8px 20px; border-radius: 999px; font-weight: 900; font-size: 1.05rem;
+      z-index: 40; pointer-events: none; text-align: center; max-width: 90vw;
+      animation: popToast 1.15s ease forwards;
     }
     @keyframes popToast {
-      0% { opacity: 0; transform: translate(-50%, 10px) scale(0.8); }
-      20% { opacity: 1; transform: translate(-50%, 0) scale(1.05); }
-      80% { opacity: 1; transform: translate(-50%, -10px) scale(1); }
-      100% { opacity: 0; transform: translate(-50%, -26px) scale(0.95); }
+      0% { opacity: 0; transform: translate(-50%, 10px) scale(0.85); }
+      18% { opacity: 1; transform: translate(-50%, 0) scale(1.04); }
+      82% { opacity: 1; transform: translate(-50%, -8px) scale(1); }
+      100% { opacity: 0; transform: translate(-50%, -22px) scale(0.95); }
     }
 
     .modal {
-      position: fixed;
-      inset: 0;
-      background: rgba(20, 14, 34, 0.74);
-      backdrop-filter: blur(4px);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 50;
+      position: fixed; inset: 0; background: rgba(20,14,34,0.72);
+      backdrop-filter: blur(4px); display: flex; align-items: center; justify-content: center;
+      padding: 16px; z-index: 50;
     }
-
     .modal-card {
-      width: 100%;
-      max-width: 600px;
-      max-height: 86vh;
-      overflow-y: auto;
-      background: var(--cream);
-      border: 4px solid var(--ink);
-      border-radius: 24px;
-      padding: 20px;
-      box-shadow: 0 12px 0 var(--ink);
+      width: 100%; max-width: 600px; max-height: 86vh; overflow-y: auto;
+      background: var(--cream); border: 4px solid var(--ink); border-radius: 24px;
+      padding: 20px; box-shadow: 0 12px 0 var(--ink);
     }
-
-    .modal-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 14px;
-    }
-    .modal-head h2 { margin: 0; font-size: 1.38rem; font-weight: 900; }
-
+    .modal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .modal-head h2 { margin: 0; font-size: 1.35rem; font-weight: 900; }
+    .modal-note { margin: 0 0 12px; font-size: 0.88rem; font-weight: 700; color: var(--ink-soft); }
     .modal-close {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      border: 2.5px solid var(--ink);
-      background: #fff;
-      color: var(--ink);
-      font-weight: 900;
-      cursor: pointer;
+      width: 36px; height: 36px; border-radius: 50%;
+      border: 2.5px solid var(--ink); background: #fff; font-weight: 900; cursor: pointer;
     }
-
-    .mode-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
+    .mode-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .mode-card {
-      border: 3px solid var(--ink);
-      background: #fff;
-      color: var(--ink);
-      border-radius: 16px;
-      padding: 14px;
-      text-align: center;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 6px;
-      box-shadow: 0 4px 0 var(--ink);
+      border: 3px solid var(--ink); background: #fff; border-radius: 16px; padding: 14px;
+      text-align: center; cursor: pointer; display: flex; flex-direction: column;
+      align-items: center; gap: 6px; box-shadow: 0 4px 0 var(--ink);
       transition: transform 0.12s ease, background 0.15s ease;
     }
     .mode-card:hover { transform: translateY(-2px); background: #FFF8DA; }
     .mode-card.active { background: var(--gold); }
     .mode-card.wide { grid-column: span 2; }
     .mode-badge {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      background: var(--ink);
-      color: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.25rem;
-      font-weight: 900;
+      width: 42px; height: 42px; border-radius: 50%; background: var(--ink); color: #fff;
+      display: flex; align-items: center; justify-content: center; font-size: 1.25rem; font-weight: 900;
     }
 
-    .category-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-      gap: 9px;
-    }
+    .category-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 9px; }
     .cat-btn {
-      border: 2.5px solid var(--ink);
-      background: #fff;
-      color: var(--ink);
-      border-radius: 14px;
-      padding: 10px;
-      cursor: pointer;
-      font-weight: 800;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-      box-shadow: 0 3px 0 var(--ink);
+      border: 2.5px solid var(--ink); background: #fff; border-radius: 14px; padding: 10px;
+      cursor: pointer; font-weight: 800; text-align: center;
+      display: flex; flex-direction: column; gap: 3px; box-shadow: 0 3px 0 var(--ink);
     }
     .cat-btn.active { background: var(--gold); }
-    .cat-btn small { font-weight: 700; opacity: 0.74; }
+    .cat-btn small { font-weight: 700; opacity: 0.72; }
 
-    .stats-list {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
+    .stats-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .stat-box {
-      background: #fff;
-      border: 2.5px solid var(--ink);
-      border-radius: 14px;
-      padding: 12px;
-      text-align: center;
+      background: #fff; border: 2.5px solid var(--ink); border-radius: 14px;
+      padding: 12px; text-align: center;
     }
-    .stat-box strong {
-      display: block;
-      font-family: var(--font-en);
-      font-size: 1.7rem;
-      font-weight: 900;
-    }
+    .stat-box strong { display: block; font-family: var(--font-en); font-size: 1.65rem; font-weight: 900; }
     .stat-box span { font-size: 0.85rem; font-weight: 700; color: var(--ink-soft); }
-
     .modal-footer { margin-top: 14px; text-align: center; }
 
     .about-text { line-height: 1.8; font-weight: 600; }
     .about-text code {
-      background: var(--ink);
-      color: var(--gold);
-      padding: 1px 6px;
-      border-radius: 6px;
-      font-family: monospace;
-      direction: ltr;
-      display: inline-block;
+      background: var(--ink); color: var(--gold); padding: 1px 6px;
+      border-radius: 6px; font-family: monospace;
     }
 
     @media (max-width: 600px) {
-      .quad.q0, .quad.q1 { padding: 84px 8px 54px; }
-      .quad.q2, .quad.q3 { padding: 54px 8px 66px; }
-      .quad-key { top: 96px; font-size: 0.7rem; padding: 1px 5px; }
-      .quad.q2 .quad-key, .quad.q3 .quad-key { top: auto; bottom: 58px; }
+      .quad { padding: 62px 8px 56px; }
       .save-badge { display: none; }
-      .hud-chip { font-size: 0.8rem; padding: 5px 10px; }
       .mode-grid { grid-template-columns: 1fr; }
       .mode-card.wide { grid-column: span 1; }
       .center-stage { gap: 4px; }
+      .hud-chip { font-size: 0.78rem; padding: 5px 10px; }
+      .quad-fallback-ar { padding: 8px 12px; font-size: clamp(1.05rem, 4.4vw, 1.45rem); }
     }
-
-    @media (max-width: 420px) {
-      .spell-slot { min-width: 34px; height: 42px; font-size: 1.3rem; border-radius: 10px; }
-      .letter-tile { width: 40px; height: 44px; font-size: 1.25rem; border-radius: 10px; }
+    @media (max-width: 400px) {
+      .quad-key { display: none; }
+      .top-right-group { gap: 5px; }
+      .icon-badge { width: 36px; height: 36px; font-size: 1.05rem; }
+      .score-box { padding: 3px 8px; }
+      .spell-slot { min-width: 36px; height: 44px; font-size: 1.35rem; }
+      .letter-tile { width: 40px; height: 44px; font-size: 1.25rem; }
+    }
+    @media (max-height: 540px) {
+      .quad { padding: 48px 14px 44px; }
+      .quad .visual-wrap { height: 22vh; }
+      .center-pic-badge { width: 96px; height: 96px; }
+      .center-audio-btn { width: 76px; height: 76px; font-size: 2rem; }
+      .center-word { font-size: 2.1rem; }
+      .center-ar-badge { padding: 8px 16px; font-size: 1.25rem; }
+      .quad-key { display: none; }
+      .spell-board { gap: 10px; padding: 58px 12px 58px; }
+      .spell-visual { min-width: 120px; min-height: 98px; padding: 8px 14px; }
     }
   </style>
 </head>
@@ -875,37 +450,25 @@
   <main id="home-screen" class="screen home-screen active">
     <div class="home-inner">
       <div class="logo-wrap">
-        <svg class="brand-logo" viewBox="0 0 160 160" role="img" aria-label="شعار لاباركوه انجلش">
-          <defs>
-            <clipPath id="brand-clip"><circle cx="80" cy="80" r="68"/></clipPath>
-          </defs>
-          <g clip-path="url(#brand-clip)">
-            <rect x="8" y="8" width="49" height="144" fill="#0E4D92"/>
-            <rect x="57" y="8" width="46" height="144" fill="#F7D117"/>
-            <rect x="103" y="8" width="49" height="144" fill="#C8102E"/>
-          </g>
-          <circle cx="80" cy="80" r="68" fill="none" stroke="#D9B45A" stroke-width="10"/>
-          <circle cx="80" cy="80" r="73" fill="none" stroke="#211B33" stroke-width="5"/>
-          <text x="80" y="99" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="900" font-size="56" fill="#FFFFFF" stroke="#211B33" stroke-width="5" paint-order="stroke">LE</text>
-        </svg>
+        <!-- اختياري: يمكنك استعادة <img src="data:image/webp;base64,..." class="brand-logo" ...> من السطر 828 في ملفك الأصلي -->
+        <div id="logo-fallback" class="logo-fallback" aria-label="شعار لاباركوه انجلش">LE</div>
       </div>
 
       <h1 class="brand-title">لاباركوه انجلش</h1>
       <p class="brand-subtitle" dir="ltr">Labarcoh English</p>
-      <p class="home-meta">600 كلمة إنجليزية • 15 قسمًا • 5 ألعاب • ترجمة اختيارية</p>
+      <p class="home-meta">600 كلمة إنجليزية • 15 قسمًا • 5 ألعاب • مطابقة بصرية دقيقة أو ترجمة عربية مباشرة</p>
 
       <div class="home-pills" role="navigation" aria-label="القائمة الرئيسية">
-        <button type="button" class="pill-btn" data-open="records-modal">الأرقام القياسية</button>
-        <button type="button" class="pill-btn" data-open="stats-modal">الإحصائيات</button>
-        <button type="button" class="pill-btn" data-open="category-modal">الأقسام: <span id="home-cat-label">الكل (600)</span></button>
-        <button type="button" class="pill-btn" id="home-trans-toggle" aria-pressed="false">الترجمة أسفل الكلمة: إخفاء</button>
-        <button type="button" class="pill-btn" id="home-accent-toggle">النطق: <span id="home-accent-label">US</span></button>
-        <button type="button" class="pill-btn" data-open="about-modal">عن التطبيق</button>
+        <button class="pill-btn" type="button" data-open="records-modal">الأرقام القياسية</button>
+        <button class="pill-btn" type="button" data-open="stats-modal">الإحصائيات</button>
+        <button class="pill-btn" type="button" data-open="category-modal">الأقسام: <span id="home-cat-label">الكل (600)</span></button>
+        <button class="pill-btn" type="button" id="home-trans-toggle" aria-pressed="false">الترجمة أسفل الكلمة: إخفاء</button>
+        <button class="pill-btn" type="button" id="home-accent-toggle">النطق: <span id="home-accent-label">US</span></button>
+        <button class="pill-btn" type="button" data-open="about-modal">عن التطبيق</button>
       </div>
 
-      <button type="button" id="play-btn" class="play-btn">ابدأ اللعب</button>
-
-      <p class="home-hint">يمكنك إظهار أو إخفاء الترجمة العربية أسفل الكلمة في أي وقت أثناء اللعب.</p>
+      <button id="play-btn" class="play-btn" type="button">ابدأ اللعب</button>
+      <p class="home-hint">عند عدم توفّر صورة مطابقة بدقة للكلمة، تُعرض الكلمة باللغة العربية داخل المربعات تلقائيًا.</p>
     </div>
   </main>
 
@@ -913,12 +476,12 @@
   <section id="game-screen" class="screen game-screen" aria-live="polite">
     <header class="game-top">
       <div class="top-right-group">
-        <button type="button" id="btn-home" class="icon-badge" title="العودة للرئيسية" aria-label="العودة للرئيسية">⌂</button>
-        <button type="button" id="btn-mode-switch" class="hud-chip" title="تغيير نمط اللعبة">
+        <button id="btn-home" class="icon-badge" type="button" title="العودة للرئيسية" aria-label="الرئيسية">⌂</button>
+        <button id="btn-mode-switch" class="hud-chip" type="button" title="تغيير نمط اللعبة">
           <span class="mode-dot" id="mode-icon">A</span>
           <span>تغيير اللعبة</span>
         </button>
-        <button type="button" id="btn-cat-chip" class="hud-chip subtle-chip" data-open="category-modal">
+        <button id="btn-cat-chip" class="hud-chip subtle-chip" type="button" data-open="category-modal">
           <span id="game-cat-label">الكل</span>
         </button>
       </div>
@@ -926,40 +489,41 @@
       <div class="score-box">
         <div class="score-main" id="score-value">0</div>
         <div class="score-sub">
-          <span class="streak-star">★</span>
-          <span id="streak-value">0</span>
+          <span class="streak-star" title="سلسلة النمط الحالي">★</span>
+          <span id="streak-value" title="سلسلة النمط الحالي">0</span>
           <span class="mastered-mini" id="mastered-mini">0/600</span>
         </div>
       </div>
     </header>
 
     <div id="quad-board" class="quad-board">
-      <button type="button" class="quad q0" data-index="0" aria-label="الخيار 1"></button>
-      <button type="button" class="quad q1" data-index="1" aria-label="الخيار 2"></button>
-      <button type="button" class="quad q2" data-index="2" aria-label="الخيار 3"></button>
-      <button type="button" class="quad q3" data-index="3" aria-label="الخيار 4"></button>
+      <button class="quad q0" type="button" data-index="0" aria-label="الخيار 1"></button>
+      <button class="quad q1" type="button" data-index="1" aria-label="الخيار 2"></button>
+      <button class="quad q2" type="button" data-index="2" aria-label="الخيار 3"></button>
+      <button class="quad q3" type="button" data-index="3" aria-label="الخيار 4"></button>
     </div>
 
     <div id="center-stage" class="center-stage">
-      <button type="button" id="center-trigger" class="center-trigger" title="اضغط لسماع النطق" aria-label="إعادة نطق الكلمة">
+      <button id="center-trigger" class="center-trigger" type="button" title="اضغط لسماع النطق">
         <span id="center-content" class="center-word" dir="ltr" lang="en">...</span>
       </button>
+      <div id="center-subhint" class="center-subhint hidden" dir="rtl">اختر المعنى العربي الصحيح</div>
       <div id="center-translation" class="center-translation hidden" dir="rtl" lang="ar"></div>
-      <button type="button" id="peek-btn" class="peek-btn">أظهر الترجمة</button>
+      <button id="peek-btn" class="peek-btn" type="button">أظهر الترجمة</button>
     </div>
 
     <div id="spell-board" class="spell-board hidden">
       <div class="spell-visual-wrap">
-        <button type="button" id="spell-audio-btn" class="spell-visual" title="اضغط للاستماع" aria-label="الاستماع إلى الكلمة"></button>
+        <button id="spell-audio-btn" class="spell-visual" type="button" title="اضغط للاستماع"></button>
         <div id="spell-translation" class="center-translation hidden" dir="rtl" lang="ar"></div>
-        <button type="button" id="spell-peek-btn" class="peek-btn">أظهر الترجمة</button>
+        <button id="spell-peek-btn" class="peek-btn" type="button">أظهر الترجمة</button>
       </div>
       <div id="spell-slots" class="spell-slots" dir="ltr"></div>
       <div id="spell-bank" class="spell-bank" dir="ltr"></div>
       <div class="spell-actions">
-        <button type="button" id="spell-clear" class="hud-chip">مسح</button>
-        <button type="button" id="spell-hint" class="hud-chip">تلميح حرف</button>
-        <button type="button" id="spell-skip" class="hud-chip">تخطّي</button>
+        <button id="spell-clear" class="hud-chip" type="button">مسح</button>
+        <button id="spell-hint" class="hud-chip" type="button">تلميح حرف</button>
+        <button id="spell-skip" class="hud-chip" type="button">تخطّي</button>
       </div>
     </div>
 
@@ -967,15 +531,15 @@
 
     <footer class="game-bottom">
       <div class="bottom-group">
-        <button type="button" id="btn-sound" class="hud-chip" title="كتم / تشغيل الصوت">🔊 الصوت</button>
+        <button id="btn-sound" class="hud-chip" type="button" title="كتم / تشغيل الصوت">🔊 الصوت</button>
         <span class="save-badge">✓ حفظ تلقائي</span>
       </div>
 
       <div class="bottom-group">
-        <button type="button" id="btn-trans-toggle" class="hud-chip trans-toggle" aria-pressed="false">
+        <button id="btn-trans-toggle" class="hud-chip trans-toggle" type="button" aria-pressed="false">
           <span id="trans-toggle-label">الترجمة: إخفاء</span>
         </button>
-        <button type="button" id="btn-accent" class="hud-chip" title="تغيير اللهجة الصوتية">
+        <button id="btn-accent" class="hud-chip" type="button" title="تغيير اللهجة الصوتية">
           <span id="game-accent-label">🇺🇸 US</span>
         </button>
       </div>
@@ -987,33 +551,33 @@
     <div class="modal-card">
       <div class="modal-head">
         <h2 id="mode-title">اختر نمط اللعبة</h2>
-        <button type="button" class="modal-close" data-close aria-label="إغلاق">✕</button>
+        <button class="modal-close" type="button" data-close aria-label="إغلاق">✕</button>
       </div>
       <div class="mode-grid">
-        <button type="button" class="mode-card" data-mode="word2pic">
+        <button class="mode-card" type="button" data-mode="word2pic">
           <span class="mode-badge">A</span>
-          <strong>كلمة ← صورة</strong>
-          <small>تظهر الكلمة في المنتصف واختر الصورة الصحيحة</small>
+          <strong>كلمة ← صورة / عربي</strong>
+          <small>تظهر الكلمة في المنتصف واختر الصورة المطابقة أو معناها بالعربية</small>
         </button>
-        <button type="button" class="mode-card" data-mode="pic2word">
+        <button class="mode-card" type="button" data-mode="pic2word">
           <span class="mode-badge">🖼</span>
-          <strong>صورة ← كلمة</strong>
-          <small>تظهر الصورة في المنتصف واختر الكلمة الإنجليزية</small>
+          <strong>صورة / عربي ← كلمة</strong>
+          <small>تظهر الصورة أو المعنى العربي واختر الكلمة الإنجليزية</small>
         </button>
-        <button type="button" class="mode-card" data-mode="listen">
+        <button class="mode-card" type="button" data-mode="listen">
           <span class="mode-badge">♪</span>
           <strong>استمع واختر</strong>
-          <small>اسمع النطق فقط واختر الصورة المطابقة</small>
+          <small>اسمع النطق واختر الصورة المطابقة أو معناها بالعربية</small>
         </button>
-        <button type="button" class="mode-card" data-mode="spell">
+        <button class="mode-card" type="button" data-mode="spell">
           <span class="mode-badge">✎</span>
           <strong>تهجئة الكلمة</strong>
           <small>رتّب الحروف لتكوين الكلمة الإنجليزية</small>
         </button>
-        <button type="button" class="mode-card wide" data-mode="mixed">
+        <button class="mode-card wide" type="button" data-mode="mixed">
           <span class="mode-badge">★</span>
           <strong>الوضع المختلط</strong>
-          <small>تبديل ذكي وتلقائي بين الصورة والكلمة والاستماع</small>
+          <small>تبديل تلقائي بين أنماط الكلمة والصورة والاستماع</small>
         </button>
       </div>
     </div>
@@ -1024,7 +588,7 @@
     <div class="modal-card">
       <div class="modal-head">
         <h2 id="cat-title">اختر القسم (600 كلمة)</h2>
-        <button type="button" class="modal-close" data-close aria-label="إغلاق">✕</button>
+        <button class="modal-close" type="button" data-close aria-label="إغلاق">✕</button>
       </div>
       <div id="category-grid" class="category-grid"></div>
     </div>
@@ -1035,8 +599,9 @@
     <div class="modal-card">
       <div class="modal-head">
         <h2 id="rec-title">الأرقام القياسية</h2>
-        <button type="button" class="modal-close" data-close aria-label="إغلاق">✕</button>
+        <button class="modal-close" type="button" data-close aria-label="إغلاق">✕</button>
       </div>
+      <p class="modal-note">تعرض هذه البطاقات أطول سلسلة إجابات صحيحة متتالية بدون أخطاء في كل نمط.</p>
       <div id="records-body" class="stats-list"></div>
     </div>
   </div>
@@ -1046,11 +611,12 @@
     <div class="modal-card">
       <div class="modal-head">
         <h2 id="stat-title">إحصائيات التقدّم</h2>
-        <button type="button" class="modal-close" data-close aria-label="إغلاق">✕</button>
+        <button class="modal-close" type="button" data-close aria-label="إغلاق">✕</button>
       </div>
       <div id="stats-body" class="stats-list"></div>
+      <p id="speech-status" class="modal-note" style="margin-top:12px;margin-bottom:0;"></p>
       <div class="modal-footer">
-        <button type="button" id="btn-reset-progress" class="pill-btn danger">إعادة ضبط التقدّم</button>
+        <button id="btn-reset-progress" class="pill-btn danger" type="button">إعادة ضبط التقدّم</button>
       </div>
     </div>
   </div>
@@ -1060,15 +626,15 @@
     <div class="modal-card">
       <div class="modal-head">
         <h2 id="about-title">عن لاباركوه انجلش</h2>
-        <button type="button" class="modal-close" data-close aria-label="إغلاق">✕</button>
+        <button class="modal-close" type="button" data-close aria-label="إغلاق">✕</button>
       </div>
       <div class="about-text">
-        <p>تطبيق ويب تعليمي مدمج في ملف واحد لتعلّم أهم <strong>600 كلمة إنجليزية</strong> شائعة، بأسلوب اللعب البصري السريع بأربع لوحات لونية.</p>
+        <p>تطبيق تعليمي مدمج في ملف واحد لتعلّم أهم <strong>600 كلمة إنجليزية</strong> شائعة عبر أربع لوحات لونية.</p>
         <ul>
-          <li>ترجمة عربية اختيارية أسفل الكلمة (دائمة أو لكلمة واحدة فقط).</li>
+          <li>دقة بصرية كاملة: لا تظهر أي صورة مضللة؛ وعند عدم توفّر رمز مطابق تمامًا للكلمة، تظهر الكلمة باللغة العربية داخل المربعات.</li>
+          <li>نظام تكرار ذكي يُعيد الكلمات التي أخطأت بها أو استخدمت فيها تلميحًا حتى تتقنها من المحاولة الأولى.</li>
           <li>نطق صوتي باللهجتين الأمريكية (US) والبريطانية (UK) عبر متصفحك.</li>
-          <li>نظام تكرار ذكي يُعيد الكلمات التي أخطأت بها تلقائيًا حتى تتقنها.</li>
-          <li>اختصارات لوحة المفاتيح: <code>1-4</code> للاختيار، <code>R</code> للنطق، <code>T</code> للترجمة، <code>P</code> لكشف الكلمة الحالية، والكتابة المباشرة و<code>Backspace</code> في وضع التهجئة.</li>
+          <li>اختصارات لوحة المفاتيح: <code>1-4</code> للاختيار، <code>R</code> للنطق، <code>T</code> للترجمة، <code>P</code> لكشف الكلمة الحالية، وفي التهجئة الكتابة المباشرة و<code>Space</code> لإعادة النطق.</li>
         </ul>
       </div>
     </div>
@@ -1091,139 +657,111 @@
       }).catch(function () {});
     }
 
-    // ================= الرسوم الفيكتور المخصّصة (44 رسمًا) =================
+    // ================= الرسوم الفيكتور المخصّصة (15 رسمًا دقيقًا) =================
     const SVGS = {
-      day: `<svg class="svg-art" viewBox="0 0 220 140" xmlns="http://www.w3.org/2000/svg"><g stroke="#211B33" stroke-width="4" stroke-linejoin="round"><circle cx="58" cy="70" r="24" fill="#FFE03D"/><path d="M58 26v12M58 102v12M14 70h12M90 70h12M27 39l9 9M80 92l9 9M89 39l-9 9M36 92l-9 9" stroke-linecap="round"/><polygon points="118,108 134,26 198,26 212,108" fill="#2A2444"/><path d="M168 48a20 20 0 1 0 18 28a15 15 0 1 1 -18 -28z" fill="#D5DCEF" stroke="none"/><circle cx="144" cy="90" r="2.6" fill="#FFE03D" stroke="none"/><circle cx="188" cy="44" r="2.2" fill="#FFE03D" stroke="none"/></g></svg>`,
-      prince: `<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="80" r="34" fill="#FCD3A1" stroke="#211B33" stroke-width="5"/><path d="M36 74c4-22 64-22 68 0" fill="#6D4C41" stroke="#211B33" stroke-width="5"/><circle cx="58" cy="84" r="4.5" fill="#211B33"/><circle cx="82" cy="84" r="4.5" fill="#211B33"/><path d="M60 98q10 8 20 0" fill="none" stroke="#211B33" stroke-width="4" stroke-linecap="round"/><polygon points="40,56 46,24 70,40 94,24 100,56" fill="#FFD166" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><circle cx="70" cy="46" r="4" fill="#E04F5F"/></svg>`,
-      room: `<svg class="svg-art" viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg"><polygon points="20,20 160,20 160,120 20,120" fill="#F4E4C1" stroke="#211B33" stroke-width="5"/><polygon points="20,120 55,92 125,92 160,120" fill="#C9A27E" stroke="#211B33" stroke-width="4"/><polygon points="20,20 55,40 55,92 20,120" fill="#DCE7F3" stroke="#211B33" stroke-width="4"/><polygon points="160,20 125,40 125,92 160,120" fill="#E3D7F5" stroke="#211B33" stroke-width="4"/><rect x="70" y="54" width="40" height="24" rx="3" fill="#8BA7E8" stroke="#211B33" stroke-width="4"/></svg>`,
-      ceiling: `<svg class="svg-art" viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg"><polygon points="18,46 54,18 126,18 162,46" fill="#FFE066" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><path d="M18 46v74h144V46" fill="rgba(255,255,255,0.45)" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><path d="M90 106V58M72 74l18-18 18 18" fill="none" stroke="#E04F5F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-      lamp: `<svg class="svg-art" viewBox="0 0 140 150" xmlns="http://www.w3.org/2000/svg"><polygon points="34,74 52,22 88,22 106,74" fill="#FFD166" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/><line x1="70" y1="74" x2="70" y2="122" stroke="#211B33" stroke-width="8"/><ellipse cx="70" cy="126" rx="30" ry="10" fill="#5E508C" stroke="#211B33" stroke-width="5"/><line x1="56" y1="74" x2="56" y2="90" stroke="#211B33" stroke-width="3"/><circle cx="56" cy="92" r="4" fill="#E04F5F"/></svg>`,
-      lunch: `<svg class="svg-art" viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg"><circle cx="144" cy="30" r="14" fill="#FFE03D" stroke="#211B33" stroke-width="4"/><circle cx="82" cy="78" r="44" fill="#FFFFFF" stroke="#211B33" stroke-width="5"/><circle cx="82" cy="78" r="30" fill="#F2F2F2" stroke="#CFC7EE" stroke-width="3"/><polygon points="62,92 82,58 102,92" fill="#F4C95D" stroke="#211B33" stroke-width="4" stroke-linejoin="round"/><path d="M68 82h28" stroke="#2EB872" stroke-width="5" stroke-linecap="round"/><rect x="132" y="54" width="10" height="52" rx="4" fill="#8BA7E8" stroke="#211B33" stroke-width="3"/></svg>`,
-      dinner: `<svg class="svg-art" viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg"><path d="M148 16a18 18 0 1 0 14 26a13 13 0 1 1 -14 -26z" fill="#FFE066" stroke="#211B33" stroke-width="3.5"/><circle cx="80" cy="82" r="44" fill="#FFFFFF" stroke="#211B33" stroke-width="5"/><circle cx="80" cy="82" r="28" fill="#5E508C" stroke="#211B33" stroke-width="4"/><circle cx="80" cy="82" r="12" fill="#FFE066"/><rect x="132" y="56" width="9" height="52" rx="4" fill="#CFD8DC" stroke="#211B33" stroke-width="3"/></svg>`,
-      sugar: `<svg class="svg-art" viewBox="0 0 160 140" xmlns="http://www.w3.org/2000/svg"><path d="M26 76h108c-6 36-24 48-54 48s-48-12-54-48z" fill="#8BA7E8" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><rect x="44" y="48" width="28" height="28" rx="4" fill="#FFFFFF" stroke="#211B33" stroke-width="4"/><rect x="82" y="46" width="28" height="28" rx="4" fill="#FFFFFF" stroke="#211B33" stroke-width="4" transform="rotate(8 96 60)"/><rect x="64" y="28" width="28" height="28" rx="4" fill="#F8FAFC" stroke="#211B33" stroke-width="4" transform="rotate(-10 78 42)"/></svg>`,
-      oil: `<svg class="svg-art" viewBox="0 0 140 150" xmlns="http://www.w3.org/2000/svg"><rect x="58" y="14" width="24" height="16" rx="4" fill="#C97A00" stroke="#211B33" stroke-width="4"/><path d="M56 30h28l8 30c8 12 10 26 10 46 0 18-10 28-32 28s-32-10-32-28c0-20 2-34 10-46z" fill="#F4C95D" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><path d="M50 86h40v28c-12 6-28 6-40 0z" fill="#FFE066" stroke="none"/><ellipse cx="70" cy="98" rx="18" ry="11" fill="#FFFFFF" stroke="#211B33" stroke-width="3"/><circle cx="70" cy="98" r="5" fill="#7CB342"/></svg>`,
-      hill: `<svg class="svg-art" viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="10" width="164" height="120" rx="16" fill="#CBEAFF" stroke="#211B33" stroke-width="5"/><path d="M8 112 Q78 24 172 112 L172 130 L8 130 Z" fill="#68B659" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><circle cx="136" cy="38" r="14" fill="#FFE03D" stroke="#211B33" stroke-width="3.5"/></svg>`,
-      valley: `<svg class="svg-art" viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="10" width="164" height="120" rx="16" fill="#CBEAFF" stroke="#211B33" stroke-width="5"/><polygon points="8,118 52,30 100,106 8,118" fill="#7E8D85" stroke="#211B33" stroke-width="4" stroke-linejoin="round"/><polygon points="172,118 128,30 80,106 172,118" fill="#68B659" stroke="#211B33" stroke-width="4" stroke-linejoin="round"/><path d="M76 130 Q90 106 104 130 Z" fill="#4DA3FF"/></svg>`,
-      seed: `<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><ellipse cx="70" cy="82" rx="34" ry="44" transform="rotate(-22 70 82)" fill="#A16E47" stroke="#211B33" stroke-width="5"/><path d="M62 56c10 14 14 34 6 50" fill="none" stroke="#6D4C41" stroke-width="5" stroke-linecap="round"/><path d="M84 34c8-16 26-14 20 2-6 10-20 4-20-2z" fill="#68B659" stroke="#211B33" stroke-width="4"/></svg>`,
-      goose: `<svg class="svg-art" viewBox="0 0 160 140" xmlns="http://www.w3.org/2000/svg"><ellipse cx="70" cy="96" rx="44" ry="26" fill="#FFFFFF" stroke="#211B33" stroke-width="5"/><path d="M92 84 C104 62 96 34 114 26 C126 22 128 38 118 46 C108 56 114 78 106 94" fill="#FFFFFF" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><polygon points="122,30 144,36 122,42" fill="#FF8C1A" stroke="#211B33" stroke-width="4" stroke-linejoin="round"/><circle cx="115" cy="33" r="3.5" fill="#211B33"/><path d="M56 120v12M82 120v12" stroke="#FF8C1A" stroke-width="6" stroke-linecap="round"/></svg>`,
-      jeans: `<svg class="svg-art" viewBox="0 0 140 150" xmlns="http://www.w3.org/2000/svg"><path d="M32 16h76l12 118H84L70 68l-14 66H20z" fill="#2B5B9A" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><line x1="32" y1="30" x2="108" y2="30" stroke="#F4C95D" stroke-width="4"/><line x1="70" y1="16" x2="70" y2="66" stroke="#211B33" stroke-width="4"/><circle cx="70" cy="23" r="3.5" fill="#F4C95D"/><path d="M34 40c10 0 16 8 16 16M106 40c-10 0-16 8-16 16" fill="none" stroke="#F4C95D" stroke-width="3"/></svg>`,
-      skirt: `<svg class="svg-art" viewBox="0 0 160 140" xmlns="http://www.w3.org/2000/svg"><rect x="46" y="18" width="68" height="18" rx="4" fill="#D84A7E" stroke="#211B33" stroke-width="5"/><polygon points="46,36 114,36 140,122 20,122" fill="#F06292" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><path d="M64 36l-10 86M80 36v86M96 36l10 86" stroke="#211B33" stroke-width="3.5"/></svg>`,
-      belt: `<svg class="svg-art" viewBox="0 0 190 110" xmlns="http://www.w3.org/2000/svg"><rect x="14" y="34" width="162" height="42" rx="14" fill="#7A4928" stroke="#211B33" stroke-width="6"/><rect x="66" y="24" width="52" height="62" rx="8" fill="#FFD166" stroke="#211B33" stroke-width="6"/><rect x="78" y="36" width="28" height="38" rx="4" fill="#7A4928" stroke="#211B33" stroke-width="4"/><line x1="92" y1="55" x2="114" y2="55" stroke="#211B33" stroke-width="5" stroke-linecap="round"/><circle cx="136" cy="55" r="4" fill="#211B33"/><circle cx="154" cy="55" r="4" fill="#211B33"/></svg>`,
-      tie: `<svg class="svg-art" viewBox="0 0 120 150" xmlns="http://www.w3.org/2000/svg"><polygon points="42,14 78,14 70,38 50,38" fill="#C8102E" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><polygon points="50,38 70,38 82,110 60,138 38,110" fill="#E04F5F" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><path d="M46 66l24-12M42 90l34-16" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/></svg>`,
-      pocket: `<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><rect x="14" y="14" width="112" height="112" rx="14" fill="#8BA7E8" stroke="#211B33" stroke-width="5"/><path d="M36 42h68v46l-34 26-34-26z" fill="#2B5B9A" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><path d="M44 50h52v34l-26 20-26-20z" fill="none" stroke="#F4C95D" stroke-width="3" stroke-dasharray="6 4"/></svg>`,
-      bracelet: `<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="70" r="44" fill="none" stroke="#FFD166" stroke-width="14"/><circle cx="70" cy="70" r="51" fill="none" stroke="#211B33" stroke-width="4"/><circle cx="70" cy="70" r="37" fill="none" stroke="#211B33" stroke-width="4"/><circle cx="70" cy="26" r="9" fill="#4DA3FF" stroke="#211B33" stroke-width="4"/><circle cx="114" cy="70" r="9" fill="#E04F5F" stroke="#211B33" stroke-width="4"/><circle cx="70" cy="114" r="9" fill="#2EB872" stroke="#211B33" stroke-width="4"/><circle cx="26" cy="70" r="9" fill="#F0A6CA" stroke="#211B33" stroke-width="4"/></svg>`,
-      hanger: `<svg class="svg-art" viewBox="0 0 220 140" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#211B33" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M100 32c0-14 22-16 22-2 0 10-12 12-12 22"/><path d="M110 52 L24 106 Q16 112 26 114 L194 114 Q204 112 196 106 Z"/></g><g fill="none" stroke="#FF8C1A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M100 32c0-14 22-16 22-2 0 10-12 12-12 22"/><path d="M110 52 L24 106 Q16 112 26 114 L194 114 Q204 112 196 106 Z"/></g></svg>`,
-      comb: `<svg class="svg-art" viewBox="0 0 180 120" xmlns="http://www.w3.org/2000/svg"><rect x="16" y="24" width="148" height="32" rx="14" fill="#F28F3B" stroke="#211B33" stroke-width="5"/><path d="M30 56v42M46 56v42M62 56v42M78 56v42M94 56v42M110 56v42M126 56v42M142 56v42M152 56v42" stroke="#211B33" stroke-width="7" stroke-linecap="round"/><path d="M30 56v40M46 56v40M62 56v40M78 56v40M94 56v40M110 56v40M126 56v40M142 56v40M152 56v40" stroke="#F28F3B" stroke-width="3" stroke-linecap="round"/></svg>`,
-      wheel: `<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="70" r="54" fill="#374151" stroke="#211B33" stroke-width="6"/><circle cx="70" cy="70" r="34" fill="#E5E7EB" stroke="#211B33" stroke-width="5"/><circle cx="70" cy="70" r="10" fill="#FFD166" stroke="#211B33" stroke-width="4"/><path d="M70 36v24M70 80v24M36 70h24M80 70h24" stroke="#211B33" stroke-width="7" stroke-linecap="round"/></svg>`,
-      tunnel: `<svg class="svg-art" viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg"><path d="M12 122 L38 22 Q90 2 142 22 L168 122 Z" fill="#68B659" stroke="#211B33" stroke-width="5" stroke-linejoin="round"/><path d="M50 122 V78 A40 40 0 0 1 130 78 V122 Z" fill="#211B33" stroke="#9E9E9E" stroke-width="8"/><polygon points="64,122 84,84 96,84 116,122" fill="#6B7280"/><line x1="90" y1="88" x2="90" y2="118" stroke="#FFE066" stroke-width="4" stroke-dasharray="6 5"/></svg>`,
-      suitcase: `<svg class="svg-art" viewBox="0 0 160 140" xmlns="http://www.w3.org/2000/svg"><path d="M58 34V22a8 8 0 0 1 8-8h28a8 8 0 0 1 8 8v12" fill="none" stroke="#211B33" stroke-width="7"/><rect x="18" y="34" width="124" height="88" rx="14" fill="#B5653B" stroke="#211B33" stroke-width="6"/><rect x="44" y="34" width="14" height="88" fill="#FFD166" stroke="#211B33" stroke-width="4"/><rect x="102" y="34" width="14" height="88" fill="#FFD166" stroke="#211B33" stroke-width="4"/><circle cx="80" cy="78" r="10" fill="#8BA7E8" stroke="#211B33" stroke-width="3"/></svg>`,
-      journey: `<svg class="svg-art" viewBox="0 0 180 130" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="10" width="160" height="110" rx="16" fill="#F6F3DC" stroke="#211B33" stroke-width="5"/><path d="M34 94 C64 94 58 38 96 38 C126 38 122 80 148 56" fill="none" stroke="#E04F5F" stroke-width="6" stroke-dasharray="9 7" stroke-linecap="round"/><circle cx="34" cy="94" r="10" fill="#2EB872" stroke="#211B33" stroke-width="4"/><path d="M148 56V26" stroke="#211B33" stroke-width="5" stroke-linecap="round"/><polygon points="148,26 166,34 148,42" fill="#E04F5F" stroke="#211B33" stroke-width="3"/></svg>`,
-      eraser: `<svg class="svg-art" viewBox="0 0 170 120" xmlns="http://www.w3.org/2000/svg"><g transform="rotate(-14 85 60)"><rect x="24" y="36" width="76" height="52" rx="10" fill="#FF8FA3" stroke="#211B33" stroke-width="5"/><rect x="88" y="36" width="58" height="52" rx="10" fill="#4DA3FF" stroke="#211B33" stroke-width="5"/></g></svg>`,
-      glue: `<svg class="svg-art" viewBox="0 0 130 150" xmlns="http://www.w3.org/2000/svg"><polygon points="65,12 52,38 78,38" fill="#FF8C1A" stroke="#211B33" stroke-width="4" stroke-linejoin="round"/><rect x="46" y="38" width="38" height="14" rx="4" fill="#FF8C1A" stroke="#211B33" stroke-width="4"/><rect x="34" y="52" width="62" height="82" rx="14" fill="#FFFFFF" stroke="#211B33" stroke-width="5"/><rect x="42" y="76" width="46" height="34" rx="6" fill="#FFD166" stroke="#211B33" stroke-width="3"/></svg>`,
-      screen: `<svg class="svg-art" viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg"><rect x="18" y="18" width="144" height="88" rx="12" fill="#211B33" stroke="#211B33" stroke-width="5"/><rect x="28" y="28" width="124" height="68" rx="6" fill="#4DA3FF"/><line x1="90" y1="106" x2="90" y2="124" stroke="#211B33" stroke-width="10"/><rect x="58" y="118" width="64" height="10" rx="5" fill="#211B33"/></svg>`,
-      push: `<svg class="svg-art" viewBox="0 0 180 130" xmlns="http://www.w3.org/2000/svg"><rect x="92" y="42" width="64" height="64" rx="8" fill="#F4C95D" stroke="#211B33" stroke-width="5"/><circle cx="38" cy="36" r="14" fill="#8BA7E8" stroke="#211B33" stroke-width="5"/><path d="M38 50L34 86M34 86L22 114M34 86L50 112M36 60L90 62" stroke="#211B33" stroke-width="7" stroke-linecap="round"/><path d="M108 24h42M138 14l12 10-12 10" fill="none" stroke="#E04F5F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-      pull: `<svg class="svg-art" viewBox="0 0 180 130" xmlns="http://www.w3.org/2000/svg"><rect x="112" y="44" width="54" height="60" rx="8" fill="#F4C95D" stroke="#211B33" stroke-width="5"/><line x1="60" y1="68" x2="112" y2="68" stroke="#211B33" stroke-width="6"/><circle cx="38" cy="36" r="14" fill="#68B6A9" stroke="#211B33" stroke-width="5"/><path d="M38 50L44 86M44 86L28 114M44 86L60 112M40 62L64 68" stroke="#211B33" stroke-width="7" stroke-linecap="round"/><path d="M90 24H48M60 14L48 24l12 10" fill="none" stroke="#4DA3FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-      big: `<svg class="svg-art" viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="96" r="14" fill="#CFC7EE" stroke="#211B33" stroke-width="5"/><circle cx="116" cy="70" r="52" fill="#FF6B6B" stroke="#211B33" stroke-width="6"/></svg>`,
-      small: `<svg class="svg-art" viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg"><circle cx="122" cy="72" r="46" fill="#CFC7EE" stroke="#211B33" stroke-width="4" opacity="0.55"/><circle cx="42" cy="92" r="18" fill="#FFE03D" stroke="#211B33" stroke-width="6"/></svg>`,
-      up: `<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><polygon points="70,12 122,68 92,68 92,126 48,126 48,68 18,68" fill="#2EB872" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/></svg>`,
-      down: `<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><polygon points="70,128 122,72 92,72 92,14 48,14 48,72 18,72" fill="#E04F5F" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/></svg>`,
-      left: `<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><polygon points="12,70 68,18 68,48 126,48 126,92 68,92 68,122" fill="#4DA3FF" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/></svg>`,
-      right: `<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><polygon points="128,70 72,18 72,48 14,48 14,92 72,92 72,122" fill="#FFB703" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/></svg>`,
-      tall: `<svg class="svg-art" viewBox="0 0 160 150" xmlns="http://www.w3.org/2000/svg"><rect x="28" y="88" width="36" height="50" rx="6" fill="#CFC7EE" stroke="#211B33" stroke-width="5"/><rect x="86" y="14" width="46" height="124" rx="8" fill="#4DA3FF" stroke="#211B33" stroke-width="6"/></svg>`,
-      short: `<svg class="svg-art" viewBox="0 0 160 150" xmlns="http://www.w3.org/2000/svg"><rect x="86" y="18" width="42" height="120" rx="6" fill="#CFC7EE" stroke="#211B33" stroke-width="4" opacity="0.55"/><rect x="24" y="88" width="46" height="50" rx="8" fill="#FFE03D" stroke="#211B33" stroke-width="6"/></svg>`,
-      wide: `<svg class="svg-art" viewBox="0 0 180 120" xmlns="http://www.w3.org/2000/svg"><rect x="14" y="34" width="152" height="52" rx="10" fill="#68B6A9" stroke="#211B33" stroke-width="6"/><path d="M36 60h108M50 46l-16 14 16 14M130 46l16 14-16 14" fill="none" stroke="#211B33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-      narrow: `<svg class="svg-art" viewBox="0 0 180 120" xmlns="http://www.w3.org/2000/svg"><rect x="68" y="16" width="44" height="88" rx="8" fill="#F28F3B" stroke="#211B33" stroke-width="6"/><path d="M18 60h38M162 60h-38M44 48l14 12-14 12M136 48l-14 12 14 12" fill="none" stroke="#211B33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-      full: `<svg class="svg-art" viewBox="0 0 140 150" xmlns="http://www.w3.org/2000/svg"><path d="M36 32h68l-10 100H46z" fill="#4DA3FF" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/><line x1="36" y1="32" x2="104" y2="32" stroke="#211B33" stroke-width="6"/></svg>`,
-      empty: `<svg class="svg-art" viewBox="0 0 140 150" xmlns="http://www.w3.org/2000/svg"><path d="M36 32h68l-10 100H46z" fill="rgba(255,255,255,0.45)" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/><line x1="36" y1="32" x2="104" y2="32" stroke="#211B33" stroke-width="6"/></svg>`,
-      pink: `<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="70" r="50" fill="#FF7AB6" stroke="#211B33" stroke-width="6"/><ellipse cx="52" cy="50" rx="14" ry="8" transform="rotate(-35 52 50)" fill="rgba(255,255,255,0.48)"/></svg>`,
-      gray: `<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="70" r="50" fill="#9CA3AF" stroke="#211B33" stroke-width="6"/><ellipse cx="52" cy="50" rx="14" ry="8" transform="rotate(-35 52 50)" fill="rgba(255,255,255,0.42)"/></svg>`
+      hanger: '<svg class="svg-art" viewBox="0 0 220 140" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#211B33" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"><path d="M100 32c0-14 22-16 22-2 0 10-12 12-12 22"/><path d="M110 52 L24 106 Q16 112 26 114 L194 114 Q204 112 196 106 Z"/></g><g fill="none" stroke="#FF8C1A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M100 32c0-14 22-16 22-2 0 10-12 12-12 22"/><path d="M110 52 L24 106 Q16 112 26 114 L194 114 Q204 112 196 106 Z"/></g></svg>',
+      big: '<svg class="svg-art" viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="96" r="14" fill="#CFC7EE" stroke="#211B33" stroke-width="5"/><circle cx="116" cy="70" r="52" fill="#FF6B6B" stroke="#211B33" stroke-width="6"/></svg>',
+      small: '<svg class="svg-art" viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg"><circle cx="122" cy="72" r="46" fill="#CFC7EE" stroke="#211B33" stroke-width="4" opacity="0.55"/><circle cx="42" cy="92" r="18" fill="#FFE03D" stroke="#211B33" stroke-width="6"/></svg>',
+      up: '<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><polygon points="70,12 122,68 92,68 92,126 48,126 48,68 18,68" fill="#2EB872" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/></svg>',
+      down: '<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><polygon points="70,128 122,72 92,72 92,14 48,14 48,72 18,72" fill="#E04F5F" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/></svg>',
+      left: '<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><polygon points="12,70 68,18 68,48 126,48 126,92 68,92 68,122" fill="#4DA3FF" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/></svg>',
+      right: '<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><polygon points="128,70 72,18 72,48 14,48 14,92 72,92 72,122" fill="#FFB703" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/></svg>',
+      tall: '<svg class="svg-art" viewBox="0 0 160 150" xmlns="http://www.w3.org/2000/svg"><rect x="28" y="88" width="36" height="50" rx="6" fill="#CFC7EE" stroke="#211B33" stroke-width="5"/><rect x="86" y="14" width="46" height="124" rx="8" fill="#4DA3FF" stroke="#211B33" stroke-width="6"/></svg>',
+      short: '<svg class="svg-art" viewBox="0 0 160 150" xmlns="http://www.w3.org/2000/svg"><rect x="86" y="18" width="42" height="120" rx="6" fill="#CFC7EE" stroke="#211B33" stroke-width="4" opacity="0.55"/><rect x="24" y="88" width="46" height="50" rx="8" fill="#FFE03D" stroke="#211B33" stroke-width="6"/></svg>',
+      wide: '<svg class="svg-art" viewBox="0 0 180 120" xmlns="http://www.w3.org/2000/svg"><rect x="14" y="34" width="152" height="52" rx="10" fill="#68B6A9" stroke="#211B33" stroke-width="6"/><path d="M36 60h108M50 46l-16 14 16 14M130 46l16 14-16 14" fill="none" stroke="#211B33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+      narrow: '<svg class="svg-art" viewBox="0 0 180 120" xmlns="http://www.w3.org/2000/svg"><rect x="68" y="16" width="44" height="88" rx="8" fill="#F28F3B" stroke="#211B33" stroke-width="6"/><path d="M18 60h38M162 60h-38M44 48l14 12-14 12M136 48l-14 12 14 12" fill="none" stroke="#211B33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+      full: '<svg class="svg-art" viewBox="0 0 140 150" xmlns="http://www.w3.org/2000/svg"><path d="M36 32h68l-10 100H46z" fill="#4DA3FF" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/><line x1="36" y1="32" x2="104" y2="32" stroke="#211B33" stroke-width="6"/></svg>',
+      empty: '<svg class="svg-art" viewBox="0 0 140 150" xmlns="http://www.w3.org/2000/svg"><path d="M36 32h68l-10 100H46z" fill="rgba(255,255,255,0.45)" stroke="#211B33" stroke-width="6" stroke-linejoin="round"/><line x1="36" y1="32" x2="104" y2="32" stroke="#211B33" stroke-width="6"/></svg>',
+      pink: '<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="70" r="52" fill="#F472B6" stroke="#211B33" stroke-width="6"/></svg>',
+      gray: '<svg class="svg-art" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg"><circle cx="70" cy="70" r="52" fill="#9CA3AF" stroke="#211B33" stroke-width="6"/></svg>'
     };
 
-    // ================= الأقسام والكلمات (600 كلمة فريدة) =================
+    // ================= الأقسام والكلمات (600 كلمة: 40 × 15) =================
+    // الحقل الثالث (icon) فارغ عمدًا لأي كلمة لا تملك رمزًا مطابقًا تمامًا أو فريدًا، لتُعرض بالعربية داخل المربعات.
     const CATEGORIES = [
-      { id: 'all', name: 'الكل', icon: '🌟' },
-      { id: 't', name: 'الوقت والتقويم', icon: '⏰' },
-      { id: 'p', name: 'الناس والعائلة', icon: '👨‍👩‍👧‍👦' },
-      { id: 'b', name: 'الجسم والصحة', icon: '🫀' },
-      { id: 'h', name: 'المنزل والأثاث', icon: '🏠' },
-      { id: 'k', name: 'الطعام والشراب', icon: '🍎' },
-      { id: 'n', name: 'الطبيعة والطقس', icon: '🌦️' },
-      { id: 'a', name: 'الحيوانات', icon: '🦁' },
-      { id: 'l', name: 'الملابس والأغراض', icon: '👕' },
-      { id: 'r', name: 'السفر والمواصلات', icon: '✈️' },
-      { id: 'c', name: 'المدينة والمهن', icon: '🏙️' },
-      { id: 'w', name: 'الدراسة والتقنية', icon: '💻' },
-      { id: 'v', name: 'أفعال يومية 1', icon: '🏃' },
-      { id: 'u', name: 'أفعال يومية 2', icon: '💡' },
-      { id: 'd', name: 'الصفات والأضداد', icon: '⚖️' },
-      { id: 'm', name: 'الألوان والأرقام والمشاعر', icon: '🎨' }
+      { id: "all", name: "الكل", icon: "🌟" },
+      { id: "t", name: "الوقت والتقويم", icon: "⏰" },
+      { id: "p", name: "الناس والعائلة", icon: "👨‍👩‍👧‍👦" },
+      { id: "b", name: "الجسم والصحة", icon: "🫀" },
+      { id: "h", name: "المنزل والأثاث", icon: "🏠" },
+      { id: "k", name: "الطعام والشراب", icon: "🍎" },
+      { id: "n", name: "الطبيعة والطقس", icon: "🌦️" },
+      { id: "a", name: "الحيوانات", icon: "🦁" },
+      { id: "l", name: "الملابس والأغراض", icon: "👕" },
+      { id: "r", name: "السفر والمواصلات", icon: "✈️" },
+      { id: "c", name: "المدينة والمهن", icon: "🏙️" },
+      { id: "w", name: "الدراسة والتقنية", icon: "💻" },
+      { id: "v", name: "أفعال يومية 1", icon: "🏃" },
+      { id: "u", name: "أفعال يومية 2", icon: "💡" },
+      { id: "d", name: "الصفات والأضداد", icon: "⚖️" },
+      { id: "m", name: "الألوان والأرقام والمشاعر", icon: "🎨" }
     ];
 
     const RAW_WORDS = [
       // t: الوقت والتقويم (40)
-      "day|يوم|svg:day|t|1","night|ليل|🌙|t|1","morning|صباح|🌅|t|1","afternoon|بعد الظهر|☀️|t|1","evening|مساء|🌇|t|1",
-      "midnight|منتصف الليل|🌌|t|2","today|اليوم|📅|t|1","tomorrow|غدًا|⏭️|t|1","yesterday|أمس|⏮️|t|1","week|أسبوع|🗓️|t|1",
-      "month|شهر|📆|t|1","year|سنة|🎆|t|1","decade|عقد|🔟|t|3","century|قرن|💯|t|3","hour|ساعة زمنية|🕐|t|1",
-      "minute|دقيقة|⏱️|t|1","second|ثانية|⏲️|t|1","moment|لحظة|✨|t|2","time|وقت|⏳|t|1","clock|ساعة حائط|🕰️|t|1",
-      "watch|ساعة يد|⌚|t|1","calendar|تقويم|📋|t|1","date|تاريخ|📌|t|2","monday|الإثنين|1️⃣|t|1","tuesday|الثلاثاء|2️⃣|t|1",
-      "wednesday|الأربعاء|3️⃣|t|1","thursday|الخميس|4️⃣|t|1","friday|الجمعة|5️⃣|t|1","saturday|السبت|6️⃣|t|1","sunday|الأحد|7️⃣|t|1",
-      "january|يناير|❄️|t|2","april|أبريل|🌷|t|2","july|يوليو|🏖️|t|2","october|أكتوبر|🎃|t|2","spring|الربيع|🌸|t|1",
-      "summer|الصيف|🌞|t|1","autumn|الخريف|🍂|t|1","winter|الشتاء|⛄|t|1","season|فصل من السنة|🔄|t|2","weekend|عطلة الأسبوع|🎉|t|1",
+      "day|يوم||t|1","night|ليل|🌙|t|1","morning|صباح|🌅|t|1","afternoon|بعد الظهر||t|1","evening|مساء|🌇|t|1",
+      "midnight|منتصف الليل||t|2","today|اليوم||t|1","tomorrow|غدًا||t|1","yesterday|أمس||t|1","week|أسبوع||t|1",
+      "month|شهر||t|1","year|سنة||t|1","decade|عقد||t|3","century|قرن||t|3","hour|ساعة زمنية||t|1",
+      "minute|دقيقة||t|1","second|ثانية||t|1","moment|لحظة||t|2","time|وقت||t|1","clock|ساعة حائط|🕰️|t|1",
+      "watch|ساعة يد|⌚|t|1","calendar|تقويم|📅|t|1","date|تاريخ||t|2","monday|الإثنين||t|1","tuesday|الثلاثاء||t|1",
+      "wednesday|الأربعاء||t|1","thursday|الخميس||t|1","friday|الجمعة||t|1","saturday|السبت||t|1","sunday|الأحد||t|1",
+      "january|يناير||t|2","april|أبريل||t|2","july|يوليو||t|2","october|أكتوبر||t|2","spring|الربيع||t|1",
+      "summer|الصيف||t|1","autumn|الخريف|🍂|t|1","winter|الشتاء||t|1","season|فصل من السنة||t|2","weekend|عطلة الأسبوع||t|1",
 
       // p: الناس والعائلة (40)
       "person|شخص|🧍|p|1","people|ناس|👥|p|1","man|رجل|👨|p|1","woman|امرأة|👩|p|1","boy|ولد|👦|p|1",
-      "girl|بنت|👧|p|1","child|طفل|🧒|p|1","baby|رضيع|👶|p|1","teenager|مراهق|🧑|p|2","adult|بالغ|🧑🏽|p|2",
-      "family|عائلة|👨‍👩‍👧‍👦|p|1","mother|أم|👩🏻‍🍼|p|1","father|أب|👨🏻‍🍼|p|1","parent|أحد الوالدين|🧑‍🤝‍🧑|p|2","son|ابن|👦🏻|p|1",
-      "daughter|ابنة|👧🏻|p|1","brother|أخ|👦🏽|p|1","sister|أخت|👧🏽|p|1","husband|زوج|🤵|p|2","wife|زوجة|👰|p|2",
-      "grandfather|جد|👴|p|1","grandmother|جدة|👵|p|1","uncle|عم أو خال|🧔|p|2","aunt|عمة أو خالة|👩‍🦱|p|2","cousin|ابن عم/خال|🤝|p|2",
-      "nephew|ابن أخ/أخت|👦🏼|p|3","niece|ابنة أخ/أخت|👧🏼|p|3","friend|صديق|🫂|p|1","neighbor|جار|🏘️|p|2","guest|ضيف|🙋|p|2",
-      "stranger|غريب|🕵️|p|2","team|فريق|🏆|p|2","crowd|حشد|🏟️|p|2","leader|قائد|🧭|p|2","king|ملك|🤴|p|1",
-      "queen|ملكة|👸|p|1","prince|أمير|svg:prince|p|2","princess|أميرة|🧚|p|2","hero|بطل|🦸|p|2","partner|شريك|🤲|p|2",
+      "girl|بنت|👧|p|1","child|طفل||p|1","baby|رضيع|👶|p|1","teenager|مراهق||p|2","adult|بالغ||p|2",
+      "family|عائلة|👨‍👩‍👧‍👦|p|1","mother|أم||p|1","father|أب||p|1","parent|أحد الوالدين||p|2","son|ابن||p|1",
+      "daughter|ابنة||p|1","brother|أخ||p|1","sister|أخت||p|1","husband|زوج||p|2","wife|زوجة||p|2",
+      "grandfather|جد|👴|p|1","grandmother|جدة|👵|p|1","uncle|عم أو خال||p|2","aunt|عمة أو خالة||p|2","cousin|ابن عم/خال||p|2",
+      "nephew|ابن أخ/أخت||p|3","niece|ابنة أخ/أخت||p|3","friend|صديق||p|1","neighbor|جار||p|2","guest|ضيف||p|2",
+      "stranger|غريب||p|2","team|فريق||p|2","crowd|حشد||p|2","leader|قائد||p|2","king|ملك|🤴|p|1",
+      "queen|ملكة|👸|p|1","prince|أمير||p|2","princess|أميرة||p|2","hero|بطل|🦸|p|2","partner|شريك||p|2",
 
       // b: الجسم والصحة (40)
-      "body|جسم|🧍‍♂️|b|1","head|رأس|🗣️|b|1","face|وجه|😊|b|1","hair|شعر|💇|b|1","eye|عين|👁️|b|1",
-      "ear|أذن|👂|b|1","nose|أنف|👃|b|1","mouth|فم|👄|b|1","lip|شفة|💋|b|2","tooth|سن|🦷|b|1",
-      "tongue|لسان|👅|b|2","neck|رقبة|🧣|b|1","shoulder|كتف|💪|b|2","arm|ذراع|🦾|b|1","elbow|مرفق|📐|b|3",
-      "hand|يد|✋|b|1","finger|إصبع|☝️|b|1","nail|ظفر|💅|b|2","chest|صدر|👕|b|2","back|ظهر|🔙|b|1",
-      "stomach|معدة / بطن|🤰|b|2","heart|قلب|❤️|b|1","blood|دم|🩸|b|2","bone|عظم|🦴|b|2","skin|بشرة / جلد|🖐️|b|2",
-      "leg|ساق|🦵|b|1","knee|ركبة|🦿|b|2","foot|قدم|🦶|b|1","toe|إصبع قدم|👣|b|2","brain|دماغ|🧠|b|2",
-      "voice|صوت الإنسان|🎙️|b|2","health|صحة|💚|b|2","doctor|طبيب|👨‍⚕️|b|1","nurse|ممرضة|👩‍⚕️|b|1","hospital|مستشفى|🏥|b|1",
-      "medicine|دواء|🧪|b|2","pill|حبة دواء|💊|b|2","fever|حمّى|🤒|b|2","pain|ألم|🤕|b|2","smile|ابتسامة|😁|b|1",
+      "body|جسم||b|1","head|رأس||b|1","face|وجه||b|1","hair|شعر||b|1","eye|عين|👁️|b|1",
+      "ear|أذن|👂|b|1","nose|أنف|👃|b|1","mouth|فم|👄|b|1","lip|شفة||b|2","tooth|سن|🦷|b|1",
+      "tongue|لسان|👅|b|2","neck|رقبة||b|1","shoulder|كتف||b|2","arm|ذراع||b|1","elbow|مرفق||b|3",
+      "hand|يد|✋|b|1","finger|إصبع|☝️|b|1","nail|ظفر|💅|b|2","chest|صدر||b|2","back|ظهر||b|1",
+      "stomach|معدة / بطن||b|2","heart|قلب|❤️|b|1","blood|دم|🩸|b|2","bone|عظم|🦴|b|2","skin|بشرة / جلد||b|2",
+      "leg|ساق|🦵|b|1","knee|ركبة||b|2","foot|قدم|🦶|b|1","toe|إصبع قدم||b|2","brain|دماغ|🧠|b|2",
+      "voice|صوت الإنسان||b|2","health|صحة||b|2","doctor|طبيب|👨‍⚕️|b|1","nurse|ممرضة|👩‍⚕️|b|1","hospital|مستشفى|🏥|b|1",
+      "medicine|دواء||b|2","pill|حبة دواء|💊|b|2","fever|حمّى|🤒|b|2","pain|ألم||b|2","smile|ابتسامة|😁|b|1",
 
       // h: المنزل والأثاث (40)
-      "house|منزل|🏡|h|1","home|بيت|🏠|h|1","room|غرفة|svg:room|h|1","bedroom|غرفة نوم|🛏️|h|1","kitchen|مطبخ|🍳|h|1",
-      "bathroom|حمام|🛁|h|1","garden|حديقة منزل|🌻|h|1","door|باب|🚪|h|1","window|نافذة|🪟|h|1","wall|جدار|🧱|h|1",
-      "floor|أرضية|🪵|h|1","ceiling|سقف داخلي|svg:ceiling|h|2","roof|سطح المنزل|🏚️|h|2","stairs|درج|🪜|h|2","balcony|شرفة|🪴|h|2",
-      "garage|مرآب|🚗|h|2","bed|سرير|🛌|h|1","pillow|وسادة|☁️|h|1","blanket|بطانية|🧣|h|2","sofa|أريكة|🛋️|h|1",
-      "chair|كرسي|🪑|h|1","table|طاولة|🍽️|h|1","desk|مكتب|🖥️|h|1","shelf|رف|📚|h|2","mirror|مرآة|🪞|h|1",
-      "lamp|مصباح|svg:lamp|h|1","light|ضوء|💡|h|1","fan|مروحة|🌀|h|2","heater|سخّان|🔥|h|2","fridge|ثلاجة|🧊|h|1",
-      "oven|فرن|🥘|h|2","microwave|ميكروويف|📻|h|2","sink|حوض غسل|🚰|h|2","shower|دش|🚿|h|1","toilet|مرحاض|🚽|h|1",
-      "towel|منشفة|🧻|h|1","soap|صابون|🧼|h|1","broom|مكنسة|🧹|h|2","key|مفتاح|🔑|h|1","lock|قفل|🔒|h|1",
+      "house|منزل|🏡|h|1","home|بيت||h|1","room|غرفة||h|1","bedroom|غرفة نوم||h|1","kitchen|مطبخ||h|1",
+      "bathroom|حمام||h|1","garden|حديقة منزل||h|1","door|باب|🚪|h|1","window|نافذة|🪟|h|1","wall|جدار|🧱|h|1",
+      "floor|أرضية||h|1","ceiling|سقف داخلي||h|2","roof|سطح المنزل||h|2","stairs|درج||h|2","balcony|شرفة||h|2",
+      "garage|مرآب||h|2","bed|سرير|🛏️|h|1","pillow|وسادة||h|1","blanket|بطانية||h|2","sofa|أريكة|🛋️|h|1",
+      "chair|كرسي|🪑|h|1","table|طاولة||h|1","desk|مكتب||h|1","shelf|رف||h|2","mirror|مرآة|🪞|h|1",
+      "lamp|مصباح||h|1","light|ضوء|💡|h|1","fan|مروحة||h|2","heater|سخّان||h|2","fridge|ثلاجة||h|1",
+      "oven|فرن||h|2","microwave|ميكروويف||h|2","sink|حوض غسل||h|2","shower|دش|🚿|h|1","toilet|مرحاض|🚽|h|1",
+      "towel|منشفة||h|1","soap|صابون|🧼|h|1","broom|مكنسة|🧹|h|2","key|مفتاح|🔑|h|1","lock|قفل|🔒|h|1",
 
       // k: الطعام والشراب (40)
-      "food|طعام|🍱|k|1","meal|وجبة|🍽️|k|1","breakfast|فطور|🥐|k|1","lunch|غداء|svg:lunch|k|1","dinner|عشاء|svg:dinner|k|1",
+      "food|طعام||k|1","meal|وجبة||k|1","breakfast|فطور||k|1","lunch|غداء||k|1","dinner|عشاء||k|1",
       "bread|خبز|🍞|k|1","rice|أرز|🍚|k|1","pasta|معكرونة|🍝|k|1","soup|شوربة|🥣|k|1","salad|سلطة|🥗|k|1",
-      "meat|لحم|🥩|k|1","chicken|دجاج|🍗|k|1","beef|لحم بقر|🍖|k|2","fish|سمك|🐟|k|1","egg|بيض|🥚|k|1",
-      "cheese|جبن|🧀|k|1","butter|زبدة|🧈|k|2","milk|حليب|🥛|k|1","yogurt|لبن زبادي|🍨|k|2","sugar|سكر|svg:sugar|k|1",
-      "salt|ملح|🧂|k|1","pepper|فلفل|🌶️|k|2","honey|عسل|🍯|k|1","oil|زيت|svg:oil|k|2","apple|تفاحة|🍎|k|1",
+      "meat|لحم|🥩|k|1","chicken|دجاج|🍗|k|1","beef|لحم بقر||k|2","fish|سمك|🐟|k|1","egg|بيض|🥚|k|1",
+      "cheese|جبن|🧀|k|1","butter|زبدة|🧈|k|2","milk|حليب|🥛|k|1","yogurt|لبن زبادي||k|2","sugar|سكر||k|1",
+      "salt|ملح|🧂|k|1","pepper|فلفل|🌶️|k|2","honey|عسل|🍯|k|1","oil|زيت||k|2","apple|تفاحة|🍎|k|1",
       "banana|موزة|🍌|k|1","orange|برتقالة|🍊|k|1","lemon|ليمونة|🍋|k|1","grape|عنب|🍇|k|1","strawberry|فراولة|🍓|k|1",
       "tomato|طماطم|🍅|k|1","potato|بطاطس|🥔|k|1","onion|بصل|🧅|k|1","carrot|جزر|🥕|k|1","water|ماء|💧|k|1",
       "tea|شاي|🍵|k|1","coffee|قهوة|☕|k|1","juice|عصير|🧃|k|1","cake|كعكة|🍰|k|1","chocolate|شوكولاتة|🍫|k|1",
 
       // n: الطبيعة والطقس (40)
-      "nature|طبيعة|🌿|n|1","sun|شمس|☀️|n|1","moon|قمر|🌕|n|1","star|نجمة|⭐|n|1","sky|سماء|🌌|n|1",
-      "cloud|سحابة|☁️|n|1","rain|مطر|🌧️|n|1","snow|ثلج|❄️|n|1","wind|رياح|💨|n|1","storm|عاصفة|🌪️|n|2",
-      "thunder|رعد|⛈️|n|2","lightning|برق|⚡|n|2","rainbow|قوس قزح|🌈|n|1","fog|ضباب|🌫️|n|2","ice|جليد|🧊|n|1",
-      "fire|نار|🔥|n|1","smoke|دخان|🚬|n|2","air|هواء|🌬️|n|1","earth|كوكب الأرض|🌍|n|1","world|العالم|🌐|n|1",
-      "mountain|جبل|⛰️|n|1","hill|تل|svg:hill|n|2","valley|وادي|svg:valley|n|2","desert|صحراء|🏜️|n|1","forest|غابة|🌲|n|1",
-      "jungle|أدغال|🌴|n|2","tree|شجرة|🌳|n|1","leaf|ورقة شجر|🍃|n|1","flower|زهرة|🌺|n|1","grass|عشب|🌱|n|1",
-      "plant|نبات|🪴|n|1","seed|بذرة|svg:seed|n|2","rock|صخرة|🪨|n|1","sand|رمل|🏖️|n|1","soil|تربة|🪱|n|2",
-      "river|نهر|🏞️|n|1","lake|بحيرة|🛶|n|1","sea|بحر|🌊|n|1","ocean|محيط|🐋|n|1","island|جزيرة|🏝️|n|1",
+      "nature|طبيعة||n|1","sun|شمس|☀️|n|1","moon|قمر|🌕|n|1","star|نجمة|⭐|n|1","sky|سماء||n|1",
+      "cloud|سحابة|☁️|n|1","rain|مطر|🌧️|n|1","snow|ثلج|❄️|n|1","wind|رياح|💨|n|1","storm|عاصفة||n|2",
+      "thunder|رعد||n|2","lightning|برق|⚡|n|2","rainbow|قوس قزح|🌈|n|1","fog|ضباب||n|2","ice|جليد|🧊|n|1",
+      "fire|نار|🔥|n|1","smoke|دخان||n|2","air|هواء||n|1","earth|كوكب الأرض|🌍|n|1","world|العالم||n|1",
+      "mountain|جبل|⛰️|n|1","hill|تل||n|2","valley|وادي||n|2","desert|صحراء|🏜️|n|1","forest|غابة||n|1",
+      "jungle|أدغال||n|2","tree|شجرة|🌳|n|1","leaf|ورقة شجر|🍃|n|1","flower|زهرة|🌺|n|1","grass|عشب||n|1",
+      "plant|نبات|🪴|n|1","seed|بذرة||n|2","rock|صخرة|🪨|n|1","sand|رمل||n|1","soil|تربة||n|2",
+      "river|نهر||n|1","lake|بحيرة||n|1","sea|بحر|🌊|n|1","ocean|محيط||n|1","island|جزيرة|🏝️|n|1",
 
-      // a: الحيوانات والحشرات (40)
+      // a: الحيوانات (40)
       "animal|حيوان|🐾|a|1","dog|كلب|🐶|a|1","cat|قطة|🐱|a|1","horse|حصان|🐴|a|1","cow|بقرة|🐮|a|1",
       "sheep|خروف|🐑|a|1","goat|ماعز|🐐|a|1","pig|خنزير|🐷|a|1","rooster|ديك|🐓|a|2","duck|بطة|🦆|a|1",
-      "goose|أوزة|svg:goose|a|2","bird|طائر|🐦|a|1","eagle|نسر|🦅|a|2","owl|بومة|🦉|a|2","parrot|ببغاء|🦜|a|2",
+      "goose|أوزة||a|2","bird|طائر|🐦|a|1","eagle|نسر|🦅|a|2","owl|بومة|🦉|a|2","parrot|ببغاء|🦜|a|2",
       "penguin|بطريق|🐧|a|1","swan|بجعة|🦢|a|2","lion|أسد|🦁|a|1","tiger|نمر|🐯|a|1","bear|دب|🐻|a|1",
       "wolf|ذئب|🐺|a|2","fox|ثعلب|🦊|a|2","elephant|فيل|🐘|a|1","giraffe|زرافة|🦒|a|1","zebra|حمار وحشي|🦓|a|1",
       "monkey|قرد|🐒|a|1","rabbit|أرنب|🐰|a|1","mouse|فأر|🐭|a|1","camel|جمل|🐪|a|1","deer|غزال|🦌|a|2",
@@ -1231,95 +769,226 @@
       "snake|ثعبان|🐍|a|1","bee|نحلة|🐝|a|1","butterfly|فراشة|🦋|a|1","ant|نملة|🐜|a|1","spider|عنكبوت|🕷️|a|1",
 
       // l: الملابس والأغراض (40)
-      "clothes|ملابس|🧺|l|1","shirt|قميص|👔|l|1","t-shirt|تيشيرت|👕|l|1","pants|بنطلون|👖|l|1","jeans|جينز|svg:jeans|l|1",
-      "shorts|شورت|🩳|l|1","dress|فستان|👗|l|1","skirt|تنورة|svg:skirt|l|2","suit|بدلة رسمية|🤵|l|2","jacket|سترة|🧥|l|1",
-      "coat|معطف|🥼|l|1","sweater|كنزة صوفية|🧶|l|2","sock|جورب|🧦|l|1","shoe|حذاء|👞|l|1","boot|حذاء طويل|👢|l|2",
+      "clothes|ملابس||l|1","shirt|قميص|👔|l|1","t-shirt|تيشيرت|👕|l|1","pants|بنطلون|👖|l|1","jeans|جينز||l|1",
+      "shorts|شورت|🩳|l|1","dress|فستان|👗|l|1","skirt|تنورة||l|2","suit|بدلة رسمية||l|2","jacket|سترة|🧥|l|1",
+      "coat|معطف||l|1","sweater|كنزة صوفية||l|2","sock|جورب|🧦|l|1","shoe|حذاء|👞|l|1","boot|حذاء طويل|👢|l|2",
       "sandal|صندل|👡|l|2","hat|قبعة|🎩|l|1","cap|طاقية|🧢|l|1","scarf|وشاح|🧣|l|1","glove|قفاز|🧤|l|1",
-      "belt|حزام|svg:belt|l|2","tie|ربطة عنق|svg:tie|l|2","pocket|جيب|svg:pocket|l|2","button|زر|🔘|l|2","zipper|سحّاب|🤐|l|3",
-      "ring|خاتم|💍|l|1","necklace|عقد / قلادة|📿|l|2","bracelet|سوار|svg:bracelet|l|3","glasses|نظارات|👓|l|1","sunglasses|نظارات شمسية|🕶️|l|1",
+      "belt|حزام||l|2","tie|ربطة عنق||l|2","pocket|جيب||l|2","button|زر||l|2","zipper|سحّاب||l|3",
+      "ring|خاتم|💍|l|1","necklace|عقد / قلادة||l|2","bracelet|سوار||l|3","glasses|نظارات|👓|l|1","sunglasses|نظارات شمسية|🕶️|l|1",
       "bag|حقيبة|👜|l|1","backpack|حقيبة ظهر|🎒|l|1","wallet|محفظة|👛|l|1","umbrella|مظلة|☂️|l|1","hanger|علاقة ملابس|svg:hanger|l|2",
-      "perfume|عطر|🧴|l|2","comb|مشط|svg:comb|l|2","brush|فرشاة|🪥|l|2","crown|تاج|👑|l|1","mask|قناع|🎭|l|1",
+      "perfume|عطر||l|2","comb|مشط||l|2","brush|فرشاة||l|2","crown|تاج|👑|l|1","mask|قناع|🎭|l|1",
 
       // r: السفر والمواصلات (40)
       "car|سيارة|🚗|r|1","bus|حافلة|🚌|r|1","truck|شاحنة|🚚|r|1","van|شاحنة صغيرة|🚐|r|2","taxi|سيارة أجرة|🚕|r|1",
       "train|قطار|🚆|r|1","subway|مترو الأنفاق|🚇|r|2","tram|ترام|🚊|r|2","bicycle|دراجة هوائية|🚲|r|1","motorcycle|دراجة نارية|🏍️|r|2",
       "scooter|سكوتر|🛴|r|2","airplane|طائرة|✈️|r|1","helicopter|مروحية|🚁|r|2","rocket|صاروخ|🚀|r|1","boat|قارب|⛵|r|1",
-      "ship|سفينة|🚢|r|1","ferry|عبّارة|⛴️|r|3","canoe|زورق|🛶|r|3","wheel|عجلة|svg:wheel|r|1","tire|إطار سيارة|⚫|r|2",
-      "engine|محرك|⚙️|r|2","fuel|وقود|⛽|r|2","road|طريق|🛣️|r|1","street|شارع|🚦|r|1","bridge|جسر|🌉|r|1",
-      "tunnel|نفق|svg:tunnel|r|2","traffic|حركة مرور|🚥|r|2","ticket|تذكرة|🎫|r|1","passport|جواز سفر|🛂|r|2","luggage|أمتعة|🧳|r|2",
-      "suitcase|حقيبة سفر|svg:suitcase|r|2","map|خريطة|🗺️|r|1","compass|بوصلة|🧭|r|2","hotel|فندق|🏨|r|1","tent|خيمة|⛺|r|1",
-      "beach|شاطئ|🏖️|r|1","airport|مطار|🛫|r|1","station|محطة|🚉|r|1","port|ميناء|⚓|r|2","journey|رحلة|svg:journey|r|2",
+      "ship|سفينة|🚢|r|1","ferry|عبّارة|⛴️|r|3","canoe|زورق|🛶|r|3","wheel|عجلة||r|1","tire|إطار سيارة||r|2",
+      "engine|محرك||r|2","fuel|وقود|⛽|r|2","road|طريق|🛣️|r|1","street|شارع||r|1","bridge|جسر|🌉|r|1",
+      "tunnel|نفق||r|2","traffic|حركة مرور||r|2","ticket|تذكرة|🎫|r|1","passport|جواز سفر|🛂|r|2","luggage|أمتعة||r|2",
+      "suitcase|حقيبة سفر|🧳|r|2","map|خريطة|🗺️|r|1","compass|بوصلة|🧭|r|2","hotel|فندق|🏨|r|1","tent|خيمة|⛺|r|1",
+      "beach|شاطئ|🏖️|r|1","airport|مطار||r|1","station|محطة||r|1","port|ميناء||r|2","journey|رحلة||r|2",
 
-      // c: المدينة والأماكن والمهن (40)
-      "city|مدينة|🏙️|c|1","town|بلدة|🏘️|c|1","village|قرية|🛖|c|1","country|دولة / بلد|🏳️|c|1","market|سوق|🏪|c|1",
-      "shop|محل|🛍️|c|1","store|متجر|🏬|c|1","bakery|مخبز|🥖|c|2","bank|بنك|🏦|c|1","office|مكتب عمل|🏢|c|1",
-      "factory|مصنع|🏭|c|2","school|مدرسة|🏫|c|1","library|مكتبة|📚|c|1","museum|متحف|🏛️|c|2","theater|مسرح|🎭|c|2",
-      "cinema|سينما|🎬|c|1","park|حديقة عامة|🌳|c|1","zoo|حديقة حيوان|🦒|c|1","farm|مزرعة|🚜|c|1","church|كنيسة|⛪|c|2",
-      "mosque|مسجد|🕌|c|1","castle|قلعة|🏰|c|1","tower|برج|🗼|c|1","palace|قصر|🏯|c|2","restaurant|مطعم|🍴|c|1",
-      "cafe|مقهى|☕|c|1","police|شرطة|👮|c|1","firefighter|رجل إطفاء|🧑‍🚒|c|2","teacher|معلم|👩‍🏫|c|1","student|طالب|🧑‍🎓|c|1",
-      "engineer|مهندس|👷|c|2","pilot|طيار|🧑‍✈️|c|2","driver|سائق|🚘|c|1","chef|طاهٍ|👨‍🍳|c|1","farmer|مزارع|🧑‍🌾|c|1",
-      "painter|رسّام|🧑‍🎨|c|2","singer|مغنٍّ|🧑‍🎤|c|2","judge|قاضٍ|🧑‍⚖️|c|3","lawyer|محامٍ|⚖️|c|3","soldier|جندي|🪖|c|2",
+      // c: المدينة والمهن (40)
+      "city|مدينة|🏙️|c|1","town|بلدة||c|1","village|قرية||c|1","country|دولة / بلد||c|1","market|سوق||c|1",
+      "shop|محل||c|1","store|متجر||c|1","bakery|مخبز||c|2","bank|بنك|🏦|c|1","office|مكتب عمل||c|1",
+      "factory|مصنع|🏭|c|2","school|مدرسة|🏫|c|1","library|مكتبة||c|1","museum|متحف|🏛️|c|2","theater|مسرح||c|2",
+      "cinema|سينما||c|1","park|حديقة عامة||c|1","zoo|حديقة حيوان||c|1","farm|مزرعة||c|1","church|كنيسة|⛪|c|2",
+      "mosque|مسجد|🕌|c|1","castle|قلعة|🏰|c|1","tower|برج|🗼|c|1","palace|قصر||c|2","restaurant|مطعم||c|1",
+      "cafe|مقهى||c|1","police|شرطة|👮|c|1","firefighter|رجل إطفاء|🧑‍🚒|c|2","teacher|معلم|👩‍🏫|c|1","student|طالب|🧑‍🎓|c|1",
+      "engineer|مهندس|👷|c|2","pilot|طيار|🧑‍✈️|c|2","driver|سائق||c|1","chef|طاهٍ|👨‍🍳|c|1","farmer|مزارع|🧑‍🌾|c|1",
+      "painter|رسّام|🧑‍🎨|c|2","singer|مغنٍّ|🧑‍🎤|c|2","judge|قاضٍ|🧑‍⚖️|c|3","lawyer|محامٍ||c|3","soldier|جندي||c|2",
 
-      // w: الدراسة والعمل والتقنية (40)
-      "book|كتاب|📖|w|1","notebook|دفتر|📓|w|1","page|صفحة|📄|w|1","paper|ورقة|📃|w|1","pen|قلم حبر|🖊️|w|1",
-      "pencil|قلم رصاص|✏️|w|1","ruler|مسطرة|📏|w|1","scissors|مقص|✂️|w|1","eraser|ممحاة|svg:eraser|w|1","glue|صمغ|svg:glue|w|2",
-      "board|سبورة|🧑‍🏫|w|1","lesson|درس|📘|w|1","exam|امتحان|📝|w|1","grade|درجة / علامة|💯|w|2","idea|فكرة|💡|w|1",
-      "question|سؤال|❓|w|1","answer|إجابة|✅|w|1","letter|رسالة / حرف|✉️|w|1","word|كلمة|🔤|w|1","number|رقم|🔢|w|1",
-      "money|نقود|💵|w|1","coin|عملة معدنية|🪙|w|1","dollar|دولار|💲|w|1","card|بطاقة|💳|w|1","gift|هدية|🎁|w|1",
-      "phone|هاتف|📱|w|1","computer|حاسوب|🖥️|w|1","laptop|حاسوب محمول|💻|w|1","tablet|جهاز لوحي|📲|w|1","screen|شاشة|svg:screen|w|1",
+      // w: الدراسة والتقنية (40)
+      "book|كتاب|📖|w|1","notebook|دفتر|📓|w|1","page|صفحة|📄|w|1","paper|ورقة||w|1","pen|قلم حبر|🖊️|w|1",
+      "pencil|قلم رصاص|✏️|w|1","ruler|مسطرة|📏|w|1","scissors|مقص|✂️|w|1","eraser|ممحاة||w|1","glue|صمغ||w|2",
+      "board|سبورة||w|1","lesson|درس||w|1","exam|امتحان||w|1","grade|درجة / علامة||w|2","idea|فكرة||w|1",
+      "question|سؤال||w|1","answer|إجابة||w|1","letter|رسالة / حرف||w|1","word|كلمة||w|1","number|رقم||w|1",
+      "money|نقود|💵|w|1","coin|عملة معدنية|🪙|w|1","dollar|دولار||w|1","card|بطاقة|💳|w|1","gift|هدية|🎁|w|1",
+      "phone|هاتف|📱|w|1","computer|حاسوب|🖥️|w|1","laptop|حاسوب محمول|💻|w|1","tablet|جهاز لوحي||w|1","screen|شاشة||w|1",
       "keyboard|لوحة مفاتيح|⌨️|w|2","camera|كاميرا|📷|w|1","radio|مذياع|📻|w|1","television|تلفاز|📺|w|1","battery|بطارية|🔋|w|1",
-      "cable|سلك / كابل|🔌|w|2","email|بريد إلكتروني|📧|w|1","message|رسالة نصية|💬|w|1","internet|إنترنت|🌐|w|1","robot|روبوت|🤖|w|1",
+      "cable|سلك / كابل||w|2","email|بريد إلكتروني||w|1","message|رسالة نصية||w|1","internet|إنترنت||w|1","robot|روبوت|🤖|w|1",
 
       // v: أفعال يومية 1 (40)
-      "eat|يأكل|🍽️|v|1","drink|يشرب|🥤|v|1","sleep|ينام|😴|v|1","wake|يستيقظ|⏰|v|1","walk|يمشي|🚶|v|1",
-      "run|يجري|🏃|v|1","jump|يقفز|🤸|v|1","swim|يسبح|🏊|v|1","fly|يطير|🕊️|v|1","climb|يتسلق|🧗|v|2",
-      "dance|يرقص|💃|v|1","sing|يغني|🎤|v|1","play|يلعب|🎮|v|1","read|يقرأ|📖|v|1","write|يكتب|✍️|v|1",
-      "draw|يرسم|✏️|v|1","paint|يدهن / يلوّن|🎨|v|1","cook|يطبخ|🍳|v|1","bake|يخبز|🧁|v|2","clean|ينظّف|🧹|v|1",
-      "wash|يغسل|🧼|v|1","cut|يقطع|✂️|v|1","open|يفتح|📂|v|1","close|يغلق|📁|v|1","push|يدفع|svg:push|v|2",
-      "pull|يسحب|svg:pull|v|2","throw|يرمي|⚾|v|2","catch|يمسك|🧤|v|2","kick|يركل|⚽|v|1","hit|يضرب|🥊|v|2",
-      "carry|يحمل|📦|v|2","hold|يقبض على|✊|v|2","drop|يسقط|⬇️|v|2","build|يبني|🏗️|v|1","break|يكسر|💔|v|1",
-      "fix|يصلح|🔧|v|1","buy|يشتري|🛒|v|1","sell|يبيع|🏷️|v|1","pay|يدفع مالًا|💳|v|1","give|يعطي|🤲|v|1",
+      "eat|يأكل||v|1","drink|يشرب||v|1","sleep|ينام|😴|v|1","wake|يستيقظ||v|1","walk|يمشي|🚶|v|1",
+      "run|يجري|🏃|v|1","jump|يقفز|🤸|v|1","swim|يسبح|🏊|v|1","fly|يطير||v|1","climb|يتسلق|🧗|v|2",
+      "dance|يرقص|💃|v|1","sing|يغني||v|1","play|يلعب||v|1","read|يقرأ||v|1","write|يكتب|✍️|v|1",
+      "draw|يرسم||v|1","paint|يدهن / يلوّن||v|1","cook|يطبخ||v|1","bake|يخبز||v|2","clean|ينظّف||v|1",
+      "wash|يغسل||v|1","cut|يقطع||v|1","open|يفتح||v|1","close|يغلق||v|1","push|يدفع||v|2",
+      "pull|يسحب||v|2","throw|يرمي||v|2","catch|يمسك||v|2","kick|يركل||v|1","hit|يضرب||v|2",
+      "carry|يحمل||v|2","hold|يقبض على||v|2","drop|يسقط||v|2","build|يبني||v|1","break|يكسر||v|1",
+      "fix|يصلح||v|1","buy|يشتري||v|1","sell|يبيع||v|1","pay|يدفع مالًا||v|1","give|يعطي||v|1",
 
       // u: أفعال يومية 2 (40)
-      "take|يأخذ|🤏|u|1","bring|يجلب|🎁|u|1","send|يرسل|📤|u|1","speak|يتحدث|🗣️|u|1","talk|يتكلم|💬|u|1",
-      "listen|يستمع|🎧|u|1","hear|يسمع|👂|u|1","see|يرى|👁️|u|1","look|ينظر|👀|u|1","find|يجد|🔍|u|1",
-      "lose|يفقد / يخسر|😞|u|1","think|يفكّر|🤔|u|1","know|يعرف|🧠|u|1","learn|يتعلّم|📚|u|1","teach|يعلّم|👩‍🏫|u|1",
-      "study|يدرس|🧑‍💻|u|1","remember|يتذكّر|💭|u|2","forget|ينسى|🤷|u|2","help|يساعد|🤝|u|1","love|يحب كثيرًا|❤️|u|1",
-      "like|يعجبه|👍|u|1","hate|يكره|👎|u|1","laugh|يضحك|😂|u|1","cry|يبكي|😢|u|1","wait|ينتظر|⏳|u|1",
-      "stop|يتوقف|🛑|u|1","start|يبدأ|▶️|u|1","finish|ينتهي|🏁|u|1","win|يفوز|🥇|u|1","live|يعيش|🏠|u|1",
-      "grow|ينمو|🌱|u|2","travel|يسافر|✈️|u|1","drive|يقود سيارة|🚗|u|1","ride|يركب|🚴|u|1","sit|يجلس|🪑|u|1",
-      "stand|يقف|🧍|u|1","turn|يدور / يلتفت|🔄|u|2","move|يتحرك|🚚|u|1","work|يعمل|💼|u|1","rest|يستريح|🛋️|u|1",
+      "take|يأخذ||u|1","bring|يجلب||u|1","send|يرسل||u|1","speak|يتحدث||u|1","talk|يتكلم||u|1",
+      "listen|يستمع||u|1","hear|يسمع||u|1","see|يرى||u|1","look|ينظر||u|1","find|يجد||u|1",
+      "lose|يفقد / يخسر||u|1","think|يفكّر|🤔|u|1","know|يعرف||u|1","learn|يتعلّم||u|1","teach|يعلّم||u|1",
+      "study|يدرس||u|1","remember|يتذكّر||u|2","forget|ينسى||u|2","help|يساعد||u|1","love|يحب كثيرًا||u|1",
+      "like|يعجبه||u|1","hate|يكره||u|1","laugh|يضحك|😂|u|1","cry|يبكي|😭|u|1","wait|ينتظر||u|1",
+      "stop|يتوقف||u|1","start|يبدأ||u|1","finish|ينتهي||u|1","win|يفوز||u|1","live|يعيش||u|1",
+      "grow|ينمو||u|2","travel|يسافر||u|1","drive|يقود سيارة||u|1","ride|يركب|🚴|u|1","sit|يجلس||u|1",
+      "stand|يقف||u|1","turn|يدور / يلتفت||u|2","move|يتحرك||u|1","work|يعمل||u|1","rest|يستريح||u|1",
 
       // d: الصفات والأضداد (40)
-      "big|كبير|svg:big|d|1","small|صغير|svg:small|d|1","tall|طويل القامة|svg:tall|d|1","short|قصير|svg:short|d|1","long|طويل المسافة|📏|d|1",
-      "wide|عريض|svg:wide|d|2","narrow|ضيّق|svg:narrow|d|2","thick|سميك|📕|d|2","thin|رفيع / نحيف|📄|d|2","heavy|ثقيل|🏋️|d|1",
-      "fast|سريع|🐆|d|1","slow|بطيء|🐌|d|1","hot|حار|🔥|d|1","cold|بارد|🥶|d|1","warm|دافئ|☀️|d|1",
-      "cool|معتدل البرودة|😎|d|1","wet|مبلّل|💦|d|1","dry|جاف|🏜️|d|1","new|جديد|✨|d|1","old|قديم / عجوز|👴|d|1",
-      "young|شاب|🧒|d|1","good|جيد|👍|d|1","bad|سيئ|👎|d|1","easy|سهل|👌|d|1","hard|صعب / صلب|🪨|d|1",
-      "soft|ناعم|🧸|d|1","loud|مرتفع الصوت|📢|d|1","quiet|هادئ|🤫|d|1","rich|غني|💰|d|1","poor|فقير|🪙|d|2",
+      "big|كبير|svg:big|d|1","small|صغير|svg:small|d|1","tall|طويل القامة|svg:tall|d|1","short|قصير|svg:short|d|1","long|طويل المسافة||d|1",
+      "wide|عريض|svg:wide|d|2","narrow|ضيّق|svg:narrow|d|2","thick|سميك||d|2","thin|رفيع / نحيف||d|2","heavy|ثقيل||d|1",
+      "fast|سريع||d|1","slow|بطيء||d|1","hot|حار||d|1","cold|بارد|🥶|d|1","warm|دافئ||d|1",
+      "cool|معتدل البرودة||d|1","wet|مبلّل||d|1","dry|جاف||d|1","new|جديد||d|1","old|قديم / عجوز||d|1",
+      "young|شاب||d|1","good|جيد||d|1","bad|سيئ||d|1","easy|سهل||d|1","hard|صعب / صلب||d|1",
+      "soft|ناعم||d|1","loud|مرتفع الصوت||d|1","quiet|هادئ|🤫|d|1","rich|غني||d|1","poor|فقير||d|2",
       "full|ممتلئ|svg:full|d|1","empty|فارغ|svg:empty|d|1","right|يمين / صحيح|svg:right|d|1","left|يسار|svg:left|d|1","up|أعلى|svg:up|d|1",
-      "down|أسفل|svg:down|d|1","near|قريب|📍|d|1","far|بعيد|🔭|d|1","early|مبكّر|🌅|d|1","late|متأخر|🌃|d|1",
+      "down|أسفل|svg:down|d|1","near|قريب||d|1","far|بعيد||d|1","early|مبكّر||d|1","late|متأخر||d|1",
 
       // m: الألوان والأرقام والمشاعر (40)
       "red|أحمر|🔴|m|1","blue|أزرق|🔵|m|1","green|أخضر|🟢|m|1","yellow|أصفر|🟡|m|1","purple|بنفسجي|🟣|m|1",
       "pink|وردي|svg:pink|m|1","brown|بني|🟤|m|1","black|أسود|⚫|m|1","white|أبيض|⚪|m|1","gray|رمادي|svg:gray|m|1",
-      "gold|ذهبي|🥇|m|2","silver|فضي|🥈|m|2","zero|صفر|0️⃣|m|1","one|واحد|1️⃣|m|1","two|اثنان|2️⃣|m|1",
+      "gold|ذهبي||m|2","silver|فضي||m|2","zero|صفر|0️⃣|m|1","one|واحد|1️⃣|m|1","two|اثنان|2️⃣|m|1",
       "three|ثلاثة|3️⃣|m|1","four|أربعة|4️⃣|m|1","five|خمسة|5️⃣|m|1","six|ستة|6️⃣|m|1","seven|سبعة|7️⃣|m|1",
-      "eight|ثمانية|8️⃣|m|1","nine|تسعة|9️⃣|m|1","ten|عشرة|🔟|m|1","hundred|مئة|💯|m|1","thousand|ألف|🔢|m|2",
-      "happy|سعيد|😄|m|1","sad|حزين|😢|m|1","angry|غاضب|😠|m|1","afraid|خائف|😨|m|1","surprised|مندهش|😲|m|2",
-      "tired|متعب|😫|m|1","hungry|جائع|😋|m|1","thirsty|عطشان|🥤|m|1","excited|متحمس|🤩|m|2","bored|يشعر بالملل|🥱|m|2",
-      "proud|فخور|🦚|m|2","calm|مطمئن / هادئ|🧘|m|2","sick|مريض|🤒|m|1","strong|قوي|💪|m|1","funny|مضحك|🤣|m|1"
+      "eight|ثمانية|8️⃣|m|1","nine|تسعة|9️⃣|m|1","ten|عشرة|🔟|m|1","hundred|مئة|💯|m|1","thousand|ألف||m|2",
+      "happy|سعيد|😄|m|1","sad|حزين|☹️|m|1","angry|غاضب|😠|m|1","afraid|خائف|😨|m|1","surprised|مندهش|😲|m|2",
+      "tired|متعب|😫|m|1","hungry|جائع||m|1","thirsty|عطشان||m|1","excited|متحمس|🤩|m|2","bored|يشعر بالملل|🥱|m|2",
+      "proud|فخور||m|2","calm|مطمئن / هادئ||m|2","sick|مريض|🤢|m|1","strong|قوي||m|1","funny|مضحك|🤣|m|1"
     ];
 
+    function normalizeIconKey(icon) {
+      return String(icon || "").replace(/\uFE0F/g, "").trim();
+    }
+
+    function checkHasVisual(icon) {
+      if (!icon) return false;
+      if (icon.indexOf("svg:") === 0) return Object.prototype.hasOwnProperty.call(SVGS, icon.slice(4));
+      return true;
+    }
+
     const WORDS = RAW_WORDS.map(function (row, idx) {
-      const parts = row.split('|');
-      return { id: idx + 1, en: parts[0], ar: parts[1], icon: parts[2], cat: parts[3], level: Number(parts[4]) || 1 };
+      const p = row.split("|");
+      const rawIcon = (p[2] || "").trim();
+      const hasVisual = checkHasVisual(rawIcon);
+      return {
+        id: idx + 1,
+        en: p[0],
+        ar: p[1],
+        icon: hasVisual ? rawIcon : "",
+        iconKey: hasVisual ? normalizeIconKey(rawIcon) : "",
+        hasVisual: hasVisual,
+        cat: p[3],
+        level: Number(p[4]) || 1
+      };
     });
 
     const VALID_WORD_IDS = new Set(WORDS.map(function (w) { return w.id; }));
     const VALID_CAT_IDS = new Set(CATEGORIES.map(function (c) { return c.id; }));
 
+    const MODE_META = {
+      word2pic: { label: "A", name: "كلمة ← صورة / عربي" },
+      pic2word: { label: "🖼", name: "صورة / عربي ← كلمة" },
+      listen: { label: "♪", name: "استمع واختر" },
+      spell: { label: "✎", name: "تهجئة الكلمة" },
+      mixed: { label: "★", name: "الوضع المختلط" }
+    };
+
+    // ================= التخزين المحلي مع التحقق الكامل =================
+    const STORAGE_KEY = "labarcoh_english_state_v2";
+    const LEGACY_KEY = "labarcoh_english_state_v1";
+
+    function createDefaultState() {
+      return {
+        score: 0,
+        bestStreak: 0,
+        correctTotal: 0,
+        wrongTotal: 0,
+        streakByMode: { word2pic: 0, pic2word: 0, listen: 0, spell: 0, mixed: 0 },
+        bestByMode: { word2pic: 0, pic2word: 0, listen: 0, spell: 0, mixed: 0 },
+        mastered: [],
+        missed: [],
+        settings: {
+          showTranslation: false,
+          soundOn: true,
+          accent: "en-US",
+          mode: "word2pic",
+          category: "all"
+        }
+      };
+    }
+
+    function toNonNegInt(val) {
+      const n = Number(val);
+      return Number.isFinite(n) && n >= 0 ? Math.floor(n) : 0;
+    }
+
+    function sanitizeIdList(arr) {
+      if (!Array.isArray(arr)) return [];
+      const seen = new Set();
+      arr.forEach(function (v) {
+        const n = Number(v);
+        if (Number.isInteger(n) && VALID_WORD_IDS.has(n)) seen.add(n);
+      });
+      return Array.from(seen);
+    }
+
+    function sanitizeState(raw) {
+      const base = createDefaultState();
+      if (!raw || typeof raw !== "object" || Array.isArray(raw)) return base;
+
+      base.score = toNonNegInt(raw.score);
+      base.bestStreak = toNonNegInt(raw.bestStreak);
+      base.correctTotal = toNonNegInt(raw.correctTotal);
+      base.wrongTotal = toNonNegInt(raw.wrongTotal);
+
+      Object.keys(MODE_META).forEach(function (m) {
+        if (raw.streakByMode && typeof raw.streakByMode === "object") {
+          base.streakByMode[m] = toNonNegInt(raw.streakByMode[m]);
+        }
+        if (raw.bestByMode && typeof raw.bestByMode === "object") {
+          base.bestByMode[m] = toNonNegInt(raw.bestByMode[m]);
+        }
+        if (base.bestByMode[m] > base.bestStreak) base.bestStreak = base.bestByMode[m];
+      });
+
+      base.mastered = sanitizeIdList(raw.mastered);
+      const masteredSet = new Set(base.mastered);
+      base.missed = sanitizeIdList(raw.missed).filter(function (id) { return !masteredSet.has(id); });
+
+      if (raw.settings && typeof raw.settings === "object") {
+        base.settings.showTranslation = !!raw.settings.showTranslation;
+        base.settings.soundOn = raw.settings.soundOn !== false;
+        base.settings.accent = raw.settings.accent === "en-GB" ? "en-GB" : "en-US";
+        base.settings.mode = Object.prototype.hasOwnProperty.call(MODE_META, raw.settings.mode) ? raw.settings.mode : "word2pic";
+        base.settings.category = VALID_CAT_IDS.has(raw.settings.category) ? raw.settings.category : "all";
+      }
+      return base;
+    }
+
+    const StorageAPI = {
+      load: function () {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_KEY);
+          if (!raw) return createDefaultState();
+          return sanitizeState(JSON.parse(raw));
+        } catch (e) {
+          return createDefaultState();
+        }
+      },
+      save: function (st) {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(st)); } catch (e) {}
+      },
+      reset: function () {
+        const fresh = createDefaultState();
+        StorageAPI.save(fresh);
+        try { localStorage.removeItem(LEGACY_KEY); } catch (e) {}
+        return fresh;
+      }
+    };
+
     // ================= أدوات مساعدة =================
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
     function shuffle(arr) {
       const copy = arr.slice();
       for (let i = copy.length - 1; i > 0; i--) {
@@ -1331,186 +1000,86 @@
       return copy;
     }
 
-    function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
-    }
-
-    function safeCount(val) {
-      const n = Number(val);
-      return Number.isFinite(n) && n >= 0 ? Math.floor(n) : 0;
-    }
-
-    function sanitizeIdList(arr) {
-      if (!Array.isArray(arr)) return [];
-      const seen = new Set();
-      const out = [];
-      for (let i = 0; i < arr.length; i++) {
-        const id = Number(arr[i]);
-        if (VALID_WORD_IDS.has(id) && !seen.has(id)) {
-          seen.add(id);
-          out.push(id);
-        }
-      }
-      return out;
-    }
-
-    // ================= التخزين المحلي =================
-    const STORAGE_KEY = 'labarcoh_english_state_v1';
-    const MODE_META = {
-      word2pic: { label: 'A', name: 'كلمة ← صورة' },
-      pic2word: { label: '🖼', name: 'صورة ← كلمة' },
-      listen: { label: '♪', name: 'استمع واختر' },
-      spell: { label: '✎', name: 'تهجئة الكلمة' },
-      mixed: { label: '★', name: 'الوضع المختلط' }
-    };
-
-    const DEFAULT_STATE = {
-      score: 0,
-      streak: 0,
-      bestStreak: 0,
-      correctTotal: 0,
-      wrongTotal: 0,
-      bestByMode: { word2pic: 0, pic2word: 0, listen: 0, spell: 0, mixed: 0 },
-      mastered: [],
-      missed: [],
-      settings: {
-        showTranslation: false,
-        soundOn: true,
-        accent: 'en-US',
-        mode: 'word2pic',
-        category: 'all'
-      }
-    };
-
-    function cloneDefault() {
-      return JSON.parse(JSON.stringify(DEFAULT_STATE));
-    }
-
-    const StorageAPI = {
-      load: function () {
-        const base = cloneDefault();
-        try {
-          const raw = localStorage.getItem(STORAGE_KEY);
-          if (!raw) return base;
-          const parsed = JSON.parse(raw);
-          if (!parsed || typeof parsed !== 'object') return base;
-
-          const pBest = (parsed.bestByMode && typeof parsed.bestByMode === 'object') ? parsed.bestByMode : {};
-          const pSet = (parsed.settings && typeof parsed.settings === 'object') ? parsed.settings : {};
-
-          return {
-            score: safeCount(parsed.score),
-            streak: safeCount(parsed.streak),
-            bestStreak: safeCount(parsed.bestStreak),
-            correctTotal: safeCount(parsed.correctTotal),
-            wrongTotal: safeCount(parsed.wrongTotal),
-            bestByMode: {
-              word2pic: safeCount(pBest.word2pic),
-              pic2word: safeCount(pBest.pic2word),
-              listen: safeCount(pBest.listen),
-              spell: safeCount(pBest.spell),
-              mixed: safeCount(pBest.mixed)
-            },
-            mastered: sanitizeIdList(parsed.mastered),
-            missed: sanitizeIdList(parsed.missed),
-            settings: {
-              showTranslation: !!pSet.showTranslation,
-              soundOn: pSet.soundOn !== false,
-              accent: pSet.accent === 'en-GB' ? 'en-GB' : 'en-US',
-              mode: Object.prototype.hasOwnProperty.call(MODE_META, pSet.mode) ? pSet.mode : 'word2pic',
-              category: VALID_CAT_IDS.has(pSet.category) ? pSet.category : 'all'
-            }
-          };
-        } catch (e) {
-          return base;
-        }
-      },
-      save: function (st) {
-        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(st)); } catch (e) {}
-      },
-      reset: function () {
-        const fresh = cloneDefault();
-        StorageAPI.save(fresh);
-        return fresh;
-      }
-    };
-
     // ================= الصوت والنطق =================
+    const HAS_SPEECH = "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
     let audioCtx = null;
     let cachedVoices = [];
+    let warnedNoSpeech = false;
 
     function getAudioCtx() {
       const Ctx = window.AudioContext || window.webkitAudioContext;
       if (!audioCtx && Ctx) audioCtx = new Ctx();
-      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume().catch(function () {});
+      if (audioCtx && audioCtx.state === "suspended") audioCtx.resume().catch(function () {});
       return audioCtx;
     }
 
     function loadVoices() {
-      if ('speechSynthesis' in window) {
-        cachedVoices = window.speechSynthesis.getVoices() || [];
+      if (HAS_SPEECH) {
+        try { cachedVoices = window.speechSynthesis.getVoices() || []; } catch (e) {}
       }
     }
     loadVoices();
-    if ('speechSynthesis' in window) {
+    if (HAS_SPEECH) {
       window.speechSynthesis.onvoiceschanged = loadVoices;
     }
 
     function playTone(freq, dur, type, vol, delay) {
-      const c = getAudioCtx();
-      if (!c) return;
-      const osc = c.createOscillator();
-      const gain = c.createGain();
-      const t0 = c.currentTime + (delay || 0);
-      osc.type = type || 'triangle';
-      osc.frequency.setValueAtTime(freq, t0);
-      gain.gain.setValueAtTime(vol || 0.12, t0);
-      gain.gain.exponentialRampToValueAtTime(0.001, t0 + (dur || 0.12));
-      osc.connect(gain);
-      gain.connect(c.destination);
-      osc.start(t0);
-      osc.stop(t0 + (dur || 0.12) + 0.02);
+      try {
+        const c = getAudioCtx();
+        if (!c) return;
+        const osc = c.createOscillator();
+        const gain = c.createGain();
+        const t0 = c.currentTime + (delay || 0);
+        osc.type = type || "triangle";
+        osc.frequency.setValueAtTime(freq, t0);
+        gain.gain.setValueAtTime(vol || 0.12, t0);
+        gain.gain.exponentialRampToValueAtTime(0.001, t0 + (dur || 0.12));
+        osc.connect(gain);
+        gain.connect(c.destination);
+        osc.start(t0);
+        osc.stop(t0 + (dur || 0.12) + 0.02);
+      } catch (e) {}
     }
 
     const AudioAPI = {
       stopSpeech: function () {
-        if ('speechSynthesis' in window) {
+        if (HAS_SPEECH) {
           try { window.speechSynthesis.cancel(); } catch (e) {}
         }
       },
       playCorrect: function (on) {
         if (!on) return;
-        playTone(523.25, 0.11, 'triangle', 0.14, 0);
-        playTone(659.25, 0.11, 'triangle', 0.14, 0.07);
-        playTone(783.99, 0.18, 'triangle', 0.15, 0.14);
+        playTone(523.25, 0.11, "triangle", 0.14, 0);
+        playTone(659.25, 0.11, "triangle", 0.14, 0.07);
+        playTone(783.99, 0.18, "triangle", 0.15, 0.14);
       },
       playWrong: function (on) {
         if (!on) return;
-        playTone(220, 0.14, 'sawtooth', 0.08, 0);
-        playTone(175, 0.18, 'sawtooth', 0.08, 0.09);
+        playTone(220, 0.14, "sawtooth", 0.08, 0);
+        playTone(175, 0.18, "sawtooth", 0.08, 0.09);
       },
       playMilestone: function (on) {
         if (!on) return;
-        [523.25, 659.25, 783.99, 1046.5].forEach(function (f, i) {
-          playTone(f, 0.16, 'triangle', 0.14, i * 0.08);
-        });
+        [523, 659, 784, 1046].forEach(function (f, i) { playTone(f, 0.16, "triangle", 0.14, i * 0.08); });
       },
-      speak: function (word, accent, on) {
-        if (!on || !word || !('speechSynthesis' in window)) return;
+      speak: function (word, accent, on, userTriggered) {
+        if (!on) return;
+        if (!HAS_SPEECH) {
+          if (userTriggered && !warnedNoSpeech) {
+            warnedNoSpeech = true;
+            toast("متصفحك لا يدعم النطق الصوتي");
+          }
+          return;
+        }
         try {
           window.speechSynthesis.cancel();
           const utter = new SpeechSynthesisUtterance(word);
-          utter.lang = accent || 'en-US';
+          utter.lang = accent || "en-US";
           utter.rate = 0.9;
           utter.pitch = 1.02;
-          const accLow = utter.lang.toLowerCase();
+          const accLow = (accent || "en-US").toLowerCase();
           const match = cachedVoices.find(function (v) { return v.lang && v.lang.toLowerCase().indexOf(accLow) === 0; });
-          const anyEn = cachedVoices.find(function (v) { return v.lang && v.lang.toLowerCase().indexOf('en') === 0; });
+          const anyEn = cachedVoices.find(function (v) { return v.lang && v.lang.toLowerCase().indexOf("en") === 0; });
           if (match || anyEn) utter.voice = match || anyEn;
           window.speechSynthesis.speak(utter);
         } catch (e) {}
@@ -1519,56 +1088,74 @@
 
     // ================= منطق اللعبة =================
     const PALETTES = [
-      ['#C8D433', '#8BA7E8', '#5E508C', '#CFC7EE'],
-      ['#F2B84B', '#68B6A9', '#E56B6F', '#F4E4C1'],
-      ['#9ED072', '#6DAEDB', '#F28F3B', '#9A7AC0'],
-      ['#F0A6CA', '#7DCFB6', '#87A0E2', '#FFE066']
+      ["#C8D433", "#8BA7E8", "#5E508C", "#CFC7EE"],
+      ["#F2B84B", "#68B6A9", "#E56B6F", "#F4E4C1"],
+      ["#9ED072", "#6DAEDB", "#F28F3B", "#9A7AC0"],
+      ["#F0A6CA", "#7DCFB6", "#87A0E2", "#FFE066"]
     ];
 
     let state = StorageAPI.load();
     let currentWord = null;
-    let roundMode = 'word2pic';
+    let roundMode = "word2pic";
+    let roundUsesArabicQuads = false;
     let options = [];
     let locked = false;
     let peekCurrent = false;
+    let hadMistakeThisRound = false;
+    let usedHintThisRound = false;
     let roundCount = 0;
-    let spellSlots = [];
+    let spellAnswer = [];
+    let spellSlotTileIds = [];
     let spellTiles = [];
 
     let roundTimer = null;
     let spellResetTimer = null;
     let toastTimer = null;
+    let pendingNextRound = false;
 
     const $ = function (id) { return document.getElementById(id); };
-    const homeScreen = $('home-screen');
-    const gameScreen = $('game-screen');
-    const quadBoard = $('quad-board');
-    const centerStage = $('center-stage');
-    const centerContent = $('center-content');
-    const centerTrans = $('center-translation');
-    const peekBtn = $('peek-btn');
-    const spellBoard = $('spell-board');
+    const homeScreen = $("home-screen");
+    const gameScreen = $("game-screen");
+    const quadBoard = $("quad-board");
+    const centerStage = $("center-stage");
+    const centerContent = $("center-content");
+    const centerSubhint = $("center-subhint");
+    const centerTrans = $("center-translation");
+    const peekBtn = $("peek-btn");
+    const spellBoard = $("spell-board");
 
-    function clearPendingTimers() {
+    function clearRoundTimers() {
       if (roundTimer) { clearTimeout(roundTimer); roundTimer = null; }
       if (spellResetTimer) { clearTimeout(spellResetTimer); spellResetTimer = null; }
+      pendingNextRound = false;
+    }
+
+    function isAnyModalOpen() {
+      return !!document.querySelector(".modal:not(.hidden)");
     }
 
     function renderVisual(word) {
-      if (word.icon && word.icon.indexOf('svg:') === 0) {
-        const key = word.icon.slice(4);
-        if (SVGS[key]) return SVGS[key];
+      if (word.hasVisual) {
+        if (word.icon.indexOf("svg:") === 0) {
+          const svg = SVGS[word.icon.slice(4)];
+          if (svg) return svg;
+        }
+        return '<span class="emoji-sticker" aria-hidden="true">' + escapeHtml(word.icon) + "</span>";
       }
-      return '<span class="emoji-sticker" aria-hidden="true">' + escapeHtml(word.icon || '❓') + '</span>';
+      return '<span class="quad-fallback-ar" dir="rtl" lang="ar">' + escapeHtml(word.ar) + "</span>";
+    }
+
+    function renderArabicQuad(word) {
+      return '<span class="quad-fallback-ar" dir="rtl" lang="ar">' + escapeHtml(word.ar) + "</span>";
     }
 
     function applyPalette(idx) {
       const pal = PALETTES[idx % PALETTES.length];
-      pal.forEach(function (hex, i) { document.documentElement.style.setProperty('--q' + i, hex); });
+      pal.forEach(function (hex, i) { document.documentElement.style.setProperty("--q" + i, hex); });
     }
 
     function getPool() {
-      if (state.settings.category === 'all') return WORDS;
+      if (state.settings.category === "all") return WORDS;
       const filtered = WORDS.filter(function (w) { return w.cat === state.settings.category; });
       return filtered.length >= 4 ? filtered : WORDS;
     }
@@ -1585,49 +1172,79 @@
       return source[Math.floor(Math.random() * source.length)] || pool[0];
     }
 
-    function pickDistractors(target, count) {
+    function pickDistractors(target, count, forceArabic) {
       const n = count || 3;
       const pool = getPool();
       const chosen = [];
-      const usedIcons = new Set([target.icon]);
+      const usedEn = new Set([target.en.toLowerCase()]);
       const usedAr = new Set([target.ar]);
-      const shuffled = shuffle(pool);
-      const sameCat = shuffled.filter(function (w) { return w.cat === target.cat && w.id !== target.id; });
-      const otherCat = shuffled.filter(function (w) { return w.cat !== target.cat && w.id !== target.id; });
-      const candidates = sameCat.concat(otherCat);
+      const usedIcons = new Set(target.hasVisual ? [target.iconKey] : []);
 
-      for (let i = 0; i < candidates.length && chosen.length < n; i++) {
-        const w = candidates[i];
-        if (usedIcons.has(w.icon) || usedAr.has(w.ar)) continue;
-        usedIcons.add(w.icon);
-        usedAr.add(w.ar);
-        chosen.push(w);
+      function tryAdd(list, requireVisual) {
+        for (let i = 0; i < list.length && chosen.length < n; i++) {
+          const w = list[i];
+          if (w.id === target.id) continue;
+          if (requireVisual && !w.hasVisual) continue;
+          if (!forceArabic && requireVisual && usedIcons.has(w.iconKey)) continue;
+          if (usedEn.has(w.en.toLowerCase()) || usedAr.has(w.ar)) continue;
+          if (!forceArabic && w.hasVisual && usedIcons.has(w.iconKey)) continue;
+          usedEn.add(w.en.toLowerCase());
+          usedAr.add(w.ar);
+          if (w.hasVisual) usedIcons.add(w.iconKey);
+          chosen.push(w);
+        }
+      }
+
+      const poolShuffled = shuffle(pool);
+      const sameCat = poolShuffled.filter(function (w) { return w.cat === target.cat && w.id !== target.id; });
+      const otherCat = poolShuffled.filter(function (w) { return w.cat !== target.cat && w.id !== target.id; });
+
+      if (forceArabic) {
+        // الهدف بلا صورة مطابقة: نختار كلمات تُعرض كلها بالعربية حتى لا ينكشف الجواب بصريًا
+        tryAdd(sameCat, false);
+        tryAdd(otherCat, false);
+        if (chosen.length < n) {
+          tryAdd(shuffle(WORDS.filter(function (w) { return w.cat !== target.cat; })), false);
+        }
+      } else {
+        // الهدف يملك صورة مطابقة: نفضّل مشتتات مصوّرة وأيقونات فريدة تمامًا
+        tryAdd(sameCat, true);
+        tryAdd(otherCat, true);
+        if (chosen.length < n) {
+          tryAdd(shuffle(WORDS.filter(function (w) { return w.hasVisual && w.cat !== target.cat; })), true);
+        }
+        if (chosen.length < n) {
+          // آخر حل إن لم يتوفر عدد كافٍ من الصور: كلمات تُكتب بالعربية داخل المربع دون أي رمز مضلل
+          tryAdd(sameCat, false);
+          tryAdd(otherCat, false);
+        }
       }
       return chosen;
     }
 
     function updateHUD() {
-      $('score-value').textContent = state.score;
-      $('streak-value').textContent = state.streak;
-      $('mastered-mini').textContent = state.mastered.length + '/' + WORDS.length;
+      const modeKey = state.settings.mode;
+      $("score-value").textContent = state.score;
+      $("streak-value").textContent = state.streakByMode[modeKey] || 0;
+      $("mastered-mini").textContent = state.mastered.length + "/" + WORDS.length;
 
-      const modeInfo = MODE_META[state.settings.mode] || MODE_META.word2pic;
-      $('mode-icon').textContent = modeInfo.label;
+      const modeInfo = MODE_META[modeKey] || MODE_META.word2pic;
+      $("mode-icon").textContent = modeInfo.label;
 
       const catObj = CATEGORIES.find(function (c) { return c.id === state.settings.category; }) || CATEGORIES[0];
-      $('home-cat-label').textContent = catObj.id === 'all' ? 'الكل (' + WORDS.length + ')' : catObj.name;
-      $('game-cat-label').textContent = catObj.name;
+      $("home-cat-label").textContent = catObj.id === "all" ? "الكل (" + WORDS.length + ")" : catObj.name;
+      $("game-cat-label").textContent = catObj.name;
 
       const transOn = !!state.settings.showTranslation;
-      $('home-trans-toggle').setAttribute('aria-pressed', String(transOn));
-      $('home-trans-toggle').textContent = 'الترجمة أسفل الكلمة: ' + (transOn ? 'إظهار' : 'إخفاء');
-      $('btn-trans-toggle').setAttribute('aria-pressed', String(transOn));
-      $('trans-toggle-label').textContent = 'الترجمة: ' + (transOn ? 'إظهار' : 'إخفاء');
+      $("home-trans-toggle").setAttribute("aria-pressed", String(transOn));
+      $("home-trans-toggle").textContent = "الترجمة أسفل الكلمة: " + (transOn ? "إظهار" : "إخفاء");
+      $("btn-trans-toggle").setAttribute("aria-pressed", String(transOn));
+      $("trans-toggle-label").textContent = "الترجمة: " + (transOn ? "إظهار" : "إخفاء");
 
-      const accShort = state.settings.accent === 'en-GB' ? 'UK' : 'US';
-      $('home-accent-label').textContent = accShort;
-      $('game-accent-label').textContent = accShort === 'UK' ? '🇬🇧 UK' : '🇺🇸 US';
-      $('btn-sound').textContent = state.settings.soundOn ? '🔊 الصوت' : '🔇 صامت';
+      const accShort = state.settings.accent === "en-GB" ? "UK" : "US";
+      $("home-accent-label").textContent = accShort;
+      $("game-accent-label").textContent = accShort === "UK" ? "🇬🇧 UK" : "🇺🇸 US";
+      $("btn-sound").textContent = state.settings.soundOn ? "🔊 الصوت" : "🔇 صامت";
 
       updateTranslationDisplay();
     }
@@ -1636,262 +1253,320 @@
       if (!currentWord) return;
       const show = !!state.settings.showTranslation || peekCurrent;
 
-      if (roundMode === 'spell') {
-        const spTrans = $('spell-translation');
-        const spPeek = $('spell-peek-btn');
-        spTrans.textContent = currentWord.ar;
-        spTrans.classList.toggle('hidden', !show);
-        spPeek.classList.toggle('hidden', show);
+      if (roundMode === "spell") {
+        const spTrans = $("spell-translation");
+        const spPeek = $("spell-peek-btn");
+        if (!currentWord.hasVisual) {
+          spTrans.classList.add("hidden");
+          spPeek.classList.add("hidden");
+        } else {
+          spTrans.textContent = currentWord.ar;
+          spTrans.classList.toggle("hidden", !show);
+          spPeek.classList.toggle("hidden", show);
+        }
         return;
       }
 
-      centerTrans.textContent = currentWord.ar;
-      centerTrans.classList.toggle('hidden', !show);
-      peekBtn.classList.toggle('hidden', show);
-
-      if (roundMode === 'pic2word') {
-        document.querySelectorAll('.quad-word-ar').forEach(function (el) {
-          el.classList.toggle('hidden', !state.settings.showTranslation);
+      if (roundMode === "pic2word") {
+        centerSubhint.classList.add("hidden");
+        if (!currentWord.hasVisual) {
+          centerTrans.classList.add("hidden");
+          peekBtn.classList.add("hidden");
+        } else {
+          centerTrans.textContent = currentWord.ar;
+          centerTrans.classList.toggle("hidden", !show);
+          peekBtn.classList.toggle("hidden", show);
+        }
+        document.querySelectorAll(".quad-word-ar").forEach(function (el) {
+          const hideArSub = !currentWord.hasVisual || !state.settings.showTranslation;
+          el.classList.toggle("hidden", hideArSub);
         });
+        return;
+      }
+
+      // word2pic أو listen: إن كانت المربعات نفسها مكتوبة بالعربية، لا نكرر الإجابة أسفل الكلمة
+      if (roundUsesArabicQuads) {
+        centerSubhint.classList.remove("hidden");
+        centerSubhint.textContent = roundMode === "listen" ? "استمع واختر المعنى العربي" : "اختر المعنى العربي الصحيح";
+        centerTrans.classList.add("hidden");
+        peekBtn.classList.add("hidden");
+      } else {
+        centerSubhint.classList.add("hidden");
+        centerTrans.textContent = currentWord.ar;
+        centerTrans.classList.toggle("hidden", !show);
+        peekBtn.classList.toggle("hidden", show);
       }
     }
 
     function toast(text) {
-      const el = $('toast-pop');
+      const el = $("toast-pop");
       if (toastTimer) { clearTimeout(toastTimer); toastTimer = null; }
       el.textContent = text;
-      el.classList.remove('hidden');
-      el.style.animation = 'none';
+      el.classList.remove("hidden");
+      el.style.animation = "none";
       void el.offsetWidth;
-      el.style.animation = '';
+      el.style.animation = "";
       toastTimer = setTimeout(function () {
-        el.classList.add('hidden');
+        el.classList.add("hidden");
         toastTimer = null;
-      }, 950);
+      }, 1150);
     }
 
     function registerSuccess() {
-      state.score += 1;
-      state.streak += 1;
-      state.correctTotal += 1;
-      if (state.streak > state.bestStreak) state.bestStreak = state.streak;
-
       const modeKey = state.settings.mode;
-      if (state.streak > (state.bestByMode[modeKey] || 0)) {
-        state.bestByMode[modeKey] = state.streak;
-      }
-      if (currentWord && state.mastered.indexOf(currentWord.id) === -1) {
-        state.mastered.push(currentWord.id);
-      }
-      if (currentWord) {
-        state.missed = state.missed.filter(function (id) { return id !== currentWord.id; });
-      }
-      StorageAPI.save(state);
+      const cleanAttempt = !hadMistakeThisRound && !usedHintThisRound;
 
-      if (state.streak > 0 && state.streak % 10 === 0) {
-        AudioAPI.playMilestone(state.settings.soundOn);
-        toast('رائع! سلسلة ' + state.streak + ' ★');
+      if (cleanAttempt) {
+        state.score += 1;
+        state.correctTotal += 1;
+        state.streakByMode[modeKey] = (state.streakByMode[modeKey] || 0) + 1;
+        const st = state.streakByMode[modeKey];
+        if (st > state.bestStreak) state.bestStreak = st;
+        if (st > (state.bestByMode[modeKey] || 0)) state.bestByMode[modeKey] = st;
+        if (state.mastered.indexOf(currentWord.id) === -1) state.mastered.push(currentWord.id);
+        state.missed = state.missed.filter(function (id) { return id !== currentWord.id; });
+        StorageAPI.save(state);
+
+        if (st > 0 && st % 10 === 0) {
+          AudioAPI.playMilestone(state.settings.soundOn);
+          toast("رائع! سلسلة " + st + " ★");
+        } else {
+          AudioAPI.playCorrect(state.settings.soundOn);
+        }
       } else {
+        if (state.missed.indexOf(currentWord.id) === -1) state.missed.push(currentWord.id);
+        StorageAPI.save(state);
         AudioAPI.playCorrect(state.settings.soundOn);
+        toast("أحسنت! سنعيدها لاحقًا لتثبيتها");
       }
       updateHUD();
     }
 
     function registerWrong() {
-      state.streak = 0;
+      const modeKey = state.settings.mode;
+      hadMistakeThisRound = true;
+      state.streakByMode[modeKey] = 0;
       state.wrongTotal += 1;
-      if (currentWord && state.missed.indexOf(currentWord.id) === -1) {
-        state.missed.push(currentWord.id);
-      }
+      state.mastered = state.mastered.filter(function (id) { return id !== currentWord.id; });
+      if (state.missed.indexOf(currentWord.id) === -1) state.missed.push(currentWord.id);
       StorageAPI.save(state);
       AudioAPI.playWrong(state.settings.soundOn);
       updateHUD();
     }
 
+    function scheduleNextRound(delayMs) {
+      if (roundTimer) { clearTimeout(roundTimer); roundTimer = null; }
+      roundTimer = setTimeout(function () {
+        roundTimer = null;
+        if (!gameScreen.classList.contains("active") || isAnyModalOpen()) {
+          pendingNextRound = true;
+          return;
+        }
+        startRound();
+      }, delayMs);
+    }
+
     function startRound() {
-      clearPendingTimers();
+      clearRoundTimers();
       locked = false;
       peekCurrent = false;
+      hadMistakeThisRound = false;
+      usedHintThisRound = false;
       roundCount += 1;
+
       currentWord = pickNextWord();
       if (!currentWord) return;
 
-      if (roundCount % 4 === 1) applyPalette(Math.floor(roundCount / 4));
+      if (roundCount % 4 === 1) applyPalette(Math.floor((roundCount - 1) / 4));
 
-      if (state.settings.mode === 'mixed') {
-        const cycle = ['word2pic', 'pic2word', 'listen'];
+      if (state.settings.mode === "mixed") {
+        const cycle = ["word2pic", "pic2word", "listen"];
         roundMode = cycle[(roundCount - 1) % cycle.length];
       } else {
         roundMode = state.settings.mode;
       }
 
-      if (roundMode === 'spell') {
-        quadBoard.classList.add('hidden');
-        centerStage.classList.add('hidden');
-        spellBoard.classList.remove('hidden');
+      if (roundMode === "spell") {
+        roundUsesArabicQuads = false;
+        quadBoard.classList.add("hidden");
+        centerStage.classList.add("hidden");
+        spellBoard.classList.remove("hidden");
         setupSpellRound();
         updateHUD();
-        AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn);
+        AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn, false);
         return;
       }
 
-      spellBoard.classList.add('hidden');
-      quadBoard.classList.remove('hidden');
-      centerStage.classList.remove('hidden');
+      spellBoard.classList.add("hidden");
+      quadBoard.classList.remove("hidden");
+      centerStage.classList.remove("hidden");
 
-      const distractors = pickDistractors(currentWord, 3);
+      roundUsesArabicQuads = (roundMode === "word2pic" || roundMode === "listen") && !currentWord.hasVisual;
+      const distractors = pickDistractors(currentWord, 3, roundUsesArabicQuads);
       options = shuffle([currentWord].concat(distractors));
 
-      if (roundMode === 'word2pic') {
-        centerContent.className = 'center-word' + (currentWord.en.length >= 9 ? ' long-word' : '');
+      if (roundMode === "word2pic") {
+        centerContent.className = "center-word";
+        centerContent.setAttribute("dir", "ltr");
+        centerContent.setAttribute("lang", "en");
         centerContent.textContent = currentWord.en;
-      } else if (roundMode === 'pic2word') {
-        centerContent.className = 'center-pic-badge';
-        centerContent.innerHTML = renderVisual(currentWord);
+      } else if (roundMode === "pic2word") {
+        if (currentWord.hasVisual) {
+          centerContent.className = "center-pic-badge";
+          centerContent.setAttribute("dir", "ltr");
+          centerContent.removeAttribute("lang");
+          centerContent.innerHTML = renderVisual(currentWord);
+        } else {
+          centerContent.className = "center-ar-badge";
+          centerContent.setAttribute("dir", "rtl");
+          centerContent.setAttribute("lang", "ar");
+          centerContent.textContent = currentWord.ar;
+        }
       } else {
-        centerContent.className = 'center-audio-btn';
-        centerContent.textContent = '🔊';
+        centerContent.className = "center-audio-btn";
+        centerContent.removeAttribute("dir");
+        centerContent.removeAttribute("lang");
+        centerContent.textContent = "🔊";
       }
 
-      document.querySelectorAll('.quad').forEach(function (btn, idx) {
+      document.querySelectorAll(".quad").forEach(function (btn, idx) {
         const w = options[idx];
-        btn.className = 'quad q' + idx;
-        btn.disabled = false;
+        btn.className = "quad q" + idx;
+        btn.disabled = !w;
+        if (!w) { btn.innerHTML = ""; return; }
 
-        if (!w) {
-          btn.innerHTML = '';
-          btn.setAttribute('aria-label', 'خيار فارغ');
-          return;
-        }
-
-        if (roundMode === 'pic2word') {
-          btn.setAttribute('aria-label', 'الخيار ' + (idx + 1) + ': ' + w.en);
+        if (roundMode === "pic2word") {
+          btn.setAttribute("aria-label", "الخيار " + (idx + 1) + ": " + w.en);
+          const hideArSub = !currentWord.hasVisual || !state.settings.showTranslation;
           btn.innerHTML =
-            '<span class="quad-key" aria-hidden="true">' + (idx + 1) + '</span>' +
-            '<span class="quad-word-en' + (w.en.length >= 9 ? ' long-word' : '') + '" dir="ltr" lang="en">' + escapeHtml(w.en) + '</span>' +
-            '<span class="quad-word-ar' + (state.settings.showTranslation ? '' : ' hidden') + '" dir="rtl" lang="ar">' + escapeHtml(w.ar) + '</span>';
+            '<span class="quad-key">' + (idx + 1) + "</span>" +
+            '<span class="quad-word-en" dir="ltr" lang="en">' + escapeHtml(w.en) + "</span>" +
+            '<span class="quad-word-ar ' + (hideArSub ? "hidden" : "") + '" dir="rtl" lang="ar">' + escapeHtml(w.ar) + "</span>";
+        } else if (roundUsesArabicQuads || !w.hasVisual) {
+          btn.setAttribute("aria-label", "الخيار " + (idx + 1) + ": " + w.ar);
+          btn.innerHTML =
+            '<span class="quad-key">' + (idx + 1) + "</span>" +
+            renderArabicQuad(w);
         } else {
-          btn.setAttribute('aria-label', 'الخيار ' + (idx + 1));
+          btn.setAttribute("aria-label", "الخيار " + (idx + 1));
           btn.innerHTML =
-            '<span class="quad-key" aria-hidden="true">' + (idx + 1) + '</span>' +
-            '<div class="visual-wrap">' + renderVisual(w) + '</div>';
+            '<span class="quad-key">' + (idx + 1) + "</span>" +
+            '<div class="visual-wrap">' + renderVisual(w) + "</div>";
         }
       });
 
       updateHUD();
-      AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn);
+      AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn, false);
     }
 
     function handleChoice(idx) {
-      if (locked || roundMode === 'spell') return;
+      if (locked || roundMode === "spell" || !currentWord) return;
       const btn = document.querySelector('.quad[data-index="' + idx + '"]');
       const picked = options[idx];
-      if (!btn || !picked || btn.classList.contains('wrong')) return;
+      if (!btn || !picked || btn.classList.contains("wrong")) return;
 
       if (picked.id === currentWord.id) {
         locked = true;
-        btn.classList.add('correct');
-        if (roundMode === 'listen') {
-          centerContent.className = 'center-word' + (currentWord.en.length >= 9 ? ' long-word' : '');
+        btn.classList.add("correct");
+        if (roundMode === "listen") {
+          centerContent.className = "center-word";
+          centerContent.setAttribute("dir", "ltr");
+          centerContent.setAttribute("lang", "en");
           centerContent.textContent = currentWord.en;
         }
         registerSuccess();
-        roundTimer = setTimeout(startRound, 850);
+        scheduleNextRound(850);
       } else {
-        btn.classList.add('wrong');
+        btn.classList.add("wrong");
         btn.disabled = true;
         registerWrong();
       }
     }
 
     // ================= نمط التهجئة =================
-    function resetSpellSlots() {
-      spellTiles.forEach(function (t) { t.used = false; });
-      spellSlots = Array.from(currentWord.en).map(function (ch) {
-        const isLetter = /[a-z]/i.test(ch);
-        return { ch: isLetter ? '' : ch, tileId: null, isLetter: isLetter };
-      });
+    function resetSpellArrays() {
+      const chars = Array.from(currentWord.en);
+      spellAnswer = chars.map(function (ch) { return /[a-z]/i.test(ch) ? "" : ch; });
+      spellSlotTileIds = chars.map(function () { return null; });
     }
 
     function setupSpellRound() {
-      $('spell-audio-btn').innerHTML = renderVisual(currentWord);
-      const chars = Array.from(currentWord.en);
-      const letters = chars.filter(function (ch) { return /[a-z]/i.test(ch); }).map(function (ch) { return ch.toLowerCase(); });
+      const btn = $("spell-audio-btn");
+      if (currentWord.hasVisual) {
+        btn.innerHTML = renderVisual(currentWord) + '<span class="spell-audio-tag" aria-hidden="true">🔊</span>';
+      } else {
+        btn.innerHTML = '<span class="spell-ar-fallback" dir="rtl" lang="ar">' + escapeHtml(currentWord.ar) + '</span><span class="spell-audio-tag" aria-hidden="true">🔊</span>';
+      }
+      resetSpellArrays();
+      const letters = Array.from(currentWord.en)
+        .filter(function (ch) { return /[a-z]/i.test(ch); })
+        .map(function (ch) { return ch.toLowerCase(); });
       spellTiles = shuffle(letters.map(function (ch, id) { return { id: id, ch: ch, used: false }; }));
-      resetSpellSlots();
       renderSpell();
     }
 
     function renderSpell() {
-      const slotsEl = $('spell-slots');
-      slotsEl.innerHTML = '';
-      spellSlots.forEach(function (slot, idx) {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        if (!slot.isLetter) {
-          btn.className = 'spell-slot sep';
-          btn.textContent = slot.ch;
-          btn.disabled = true;
-          btn.setAttribute('aria-hidden', 'true');
+      const slotsEl = $("spell-slots");
+      slotsEl.innerHTML = "";
+      spellAnswer.forEach(function (val, idx) {
+        const targetCh = currentWord.en[idx];
+        const b = document.createElement("button");
+        b.type = "button";
+        if (!/[a-z]/i.test(targetCh)) {
+          b.className = "spell-slot sep";
+          b.textContent = targetCh;
+          b.disabled = true;
         } else {
-          btn.className = 'spell-slot' + (slot.ch ? ' filled' : '');
-          btn.textContent = slot.ch;
-          btn.disabled = locked || !slot.ch;
-          btn.setAttribute('aria-label', slot.ch ? ('إزالة الحرف ' + slot.ch.toUpperCase()) : ('خانة فارغة ' + (idx + 1)));
-          btn.onclick = function () { removeSpellChar(idx); };
+          b.className = "spell-slot" + (val ? " filled" : "");
+          b.textContent = val;
+          b.onclick = function () { removeSpellChar(idx); };
         }
-        slotsEl.appendChild(btn);
+        slotsEl.appendChild(b);
       });
 
-      const bankEl = $('spell-bank');
-      bankEl.innerHTML = '';
+      const bankEl = $("spell-bank");
+      bankEl.innerHTML = "";
       spellTiles.forEach(function (tile) {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'letter-tile';
-        btn.textContent = tile.ch;
-        btn.disabled = tile.used || locked;
-        btn.onclick = function () { pickSpellTile(tile.id); };
-        bankEl.appendChild(btn);
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "letter-tile";
+        b.textContent = tile.ch;
+        b.disabled = tile.used || locked;
+        b.onclick = function () { pickSpellTile(tile.id); };
+        bankEl.appendChild(b);
       });
-    }
-
-    function firstEmptySlotIndex() {
-      for (let i = 0; i < spellSlots.length; i++) {
-        if (spellSlots[i].isLetter && !spellSlots[i].ch) return i;
-      }
-      return -1;
     }
 
     function pickSpellTile(tileId) {
-      if (locked) return;
+      if (locked || !currentWord) return;
       const tile = spellTiles.find(function (t) { return t.id === tileId && !t.used; });
-      const slotIdx = firstEmptySlotIndex();
+      const slotIdx = spellAnswer.indexOf("");
       if (!tile || slotIdx === -1) return;
       tile.used = true;
-      spellSlots[slotIdx].ch = tile.ch;
-      spellSlots[slotIdx].tileId = tile.id;
+      spellAnswer[slotIdx] = tile.ch;
+      spellSlotTileIds[slotIdx] = tile.id;
       renderSpell();
-      if (firstEmptySlotIndex() === -1) checkSpellAnswer();
+      if (spellAnswer.indexOf("") === -1) checkSpellAnswer();
     }
 
     function removeSpellChar(slotIdx) {
-      if (locked) return;
-      const slot = spellSlots[slotIdx];
-      if (!slot || !slot.isLetter || !slot.ch) return;
-      if (slot.tileId !== null) {
-        const tile = spellTiles.find(function (t) { return t.id === slot.tileId; });
-        if (tile) tile.used = false;
-      }
-      slot.ch = '';
-      slot.tileId = null;
+      if (locked || !currentWord) return;
+      const ch = spellAnswer[slotIdx];
+      if (!ch || !/[a-z]/i.test(currentWord.en[slotIdx])) return;
+      const tileId = spellSlotTileIds[slotIdx];
+      const tile = tileId !== null
+        ? spellTiles.find(function (t) { return t.id === tileId; })
+        : spellTiles.find(function (t) { return t.used && t.ch === ch; });
+      if (tile) tile.used = false;
+      spellAnswer[slotIdx] = "";
+      spellSlotTileIds[slotIdx] = null;
       renderSpell();
     }
 
     function removeLastSpellChar() {
-      if (locked) return;
-      for (let i = spellSlots.length - 1; i >= 0; i--) {
-        if (spellSlots[i].isLetter && spellSlots[i].ch) {
+      if (locked || !currentWord) return;
+      for (let i = spellAnswer.length - 1; i >= 0; i--) {
+        if (spellAnswer[i] && /[a-z]/i.test(currentWord.en[i])) {
           removeSpellChar(i);
           return;
         }
@@ -1899,87 +1574,95 @@
     }
 
     function checkSpellAnswer() {
-      const attempt = spellSlots.map(function (s) { return s.ch; }).join('').toLowerCase();
+      const attempt = spellAnswer.join("").toLowerCase();
       const target = currentWord.en.toLowerCase();
-      const slotEls = document.querySelectorAll('.spell-slot:not(.sep)');
+      const slotEls = document.querySelectorAll(".spell-slot:not(.sep)");
+      locked = true;
+
       if (attempt === target) {
-        locked = true;
-        slotEls.forEach(function (el) { el.classList.add('right'); });
+        slotEls.forEach(function (el) { el.classList.add("right"); });
         registerSuccess();
-        AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn);
-        roundTimer = setTimeout(startRound, 1000);
+        AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn, false);
+        scheduleNextRound(1000);
       } else {
-        locked = true;
-        slotEls.forEach(function (el) { el.classList.add('wrong'); });
+        slotEls.forEach(function (el) { el.classList.add("wrong"); });
         registerWrong();
         spellResetTimer = setTimeout(function () {
-          locked = false;
-          resetSpellSlots();
-          renderSpell();
           spellResetTimer = null;
+          if (!currentWord || roundMode !== "spell") { locked = false; return; }
+          spellTiles.forEach(function (t) { t.used = false; });
+          resetSpellArrays();
+          locked = false;
+          renderSpell();
         }, 550);
       }
     }
 
     // ================= النوافذ والأقسام =================
-    function isAnyModalOpen() {
-      return !!document.querySelector('.modal:not(.hidden)');
-    }
-
     function openModal(id) {
-      if (id === 'category-modal') buildCategoryGrid();
-      if (id === 'records-modal') buildRecords();
-      if (id === 'stats-modal') buildStats();
-      if (id === 'mode-modal') {
-        document.querySelectorAll('.mode-card').forEach(function (b) {
-          b.classList.toggle('active', b.dataset.mode === state.settings.mode);
+      if (id === "category-modal") buildCategoryGrid();
+      if (id === "records-modal") buildRecords();
+      if (id === "stats-modal") buildStats();
+      if (id === "mode-modal") {
+        document.querySelectorAll(".mode-card").forEach(function (b) {
+          b.classList.toggle("active", b.dataset.mode === state.settings.mode);
         });
       }
-      $(id).classList.remove('hidden');
+      $(id).classList.remove("hidden");
     }
 
     function closeModals() {
-      document.querySelectorAll('.modal').forEach(function (m) { m.classList.add('hidden'); });
+      document.querySelectorAll(".modal").forEach(function (m) { m.classList.add("hidden"); });
+      if (pendingNextRound && gameScreen.classList.contains("active")) {
+        pendingNextRound = false;
+        startRound();
+      }
     }
 
     function buildCategoryGrid() {
-      const grid = $('category-grid');
-      grid.innerHTML = '';
+      const grid = $("category-grid");
+      grid.innerHTML = "";
       CATEGORIES.forEach(function (c) {
-        const count = c.id === 'all' ? WORDS.length : WORDS.filter(function (w) { return w.cat === c.id; }).length;
-        const done = c.id === 'all'
-          ? state.mastered.length
-          : WORDS.filter(function (w) { return w.cat === c.id && state.mastered.indexOf(w.id) !== -1; }).length;
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'cat-btn' + (state.settings.category === c.id ? ' active' : '');
-        btn.innerHTML = '<span>' + escapeHtml(c.icon + ' ' + c.name) + '</span><small>أُتقنت: ' + done + ' / ' + count + '</small>';
+        const list = c.id === "all" ? WORDS : WORDS.filter(function (w) { return w.cat === c.id; });
+        const done = list.filter(function (w) { return state.mastered.indexOf(w.id) !== -1; }).length;
+        const visCount = list.filter(function (w) { return w.hasVisual; }).length;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "cat-btn" + (state.settings.category === c.id ? " active" : "");
+        btn.innerHTML =
+          "<span>" + escapeHtml(c.icon) + " " + escapeHtml(c.name) + "</span>" +
+          "<small>أُتقنت: " + done + " / " + list.length + "</small>" +
+          "<small>صور دقيقة: " + visCount + " • عربي: " + (list.length - visCount) + "</small>";
         btn.onclick = function () {
+          const changed = state.settings.category !== c.id;
           state.settings.category = c.id;
           StorageAPI.save(state);
           closeModals();
           updateHUD();
-          if (gameScreen.classList.contains('active')) startRound();
+          if (changed && gameScreen.classList.contains("active")) startRound();
         };
         grid.appendChild(btn);
       });
     }
 
     function buildRecords() {
-      $('records-body').innerHTML = Object.keys(MODE_META).map(function (k) {
+      $("records-body").innerHTML = Object.keys(MODE_META).map(function (k) {
         const meta = MODE_META[k];
-        return '<div class="stat-box"><strong>' + (state.bestByMode[k] || 0) + '</strong><span>' + escapeHtml(meta.label + ' ' + meta.name) + '</span></div>';
-      }).join('');
+        return '<div class="stat-box"><strong>' + (state.bestByMode[k] || 0) + "</strong><span>" + escapeHtml(meta.label + " " + meta.name) + "</span></div>";
+      }).join("");
     }
 
     function buildStats() {
       const total = state.correctTotal + state.wrongTotal;
       const acc = total ? Math.round((state.correctTotal / total) * 100) : 0;
-      $('stats-body').innerHTML =
-        '<div class="stat-box"><strong>' + state.score + '</strong><span>إجمالي النقاط</span></div>' +
-        '<div class="stat-box"><strong>' + state.bestStreak + '</strong><span>أطول سلسلة</span></div>' +
-        '<div class="stat-box"><strong>' + state.mastered.length + '/' + WORDS.length + '</strong><span>كلمات متقَنة</span></div>' +
-        '<div class="stat-box"><strong>' + acc + '%</strong><span>دقة الإجابات</span></div>';
+      $("stats-body").innerHTML =
+        '<div class="stat-box"><strong>' + state.score + "</strong><span>إجمالي النقاط (من أول محاولة)</span></div>" +
+        '<div class="stat-box"><strong>' + state.bestStreak + "</strong><span>أطول سلسلة</span></div>" +
+        '<div class="stat-box"><strong>' + state.mastered.length + "/" + WORDS.length + "</strong><span>كلمات متقَنة</span></div>" +
+        '<div class="stat-box"><strong>' + acc + "%</strong><span>دقة الإجابات</span></div>";
+      $("speech-status").textContent = HAS_SPEECH
+        ? "النطق الصوتي مدعوم في هذا المتصفح."
+        : "تنبيه: متصفحك الحالي لا يدعم النطق الصوتي الآلي.";
     }
 
     // ================= ربط الأحداث =================
@@ -1990,137 +1673,140 @@
     }
 
     function toggleAccent() {
-      state.settings.accent = state.settings.accent === 'en-US' ? 'en-GB' : 'en-US';
+      state.settings.accent = state.settings.accent === "en-US" ? "en-GB" : "en-US";
       StorageAPI.save(state);
       updateHUD();
-      if (gameScreen.classList.contains('active') && currentWord) {
-        AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn);
+      if (currentWord && gameScreen.classList.contains("active")) {
+        AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn, true);
       }
     }
 
-    $('play-btn').onclick = function () {
-      homeScreen.classList.remove('active');
-      gameScreen.classList.add('active');
+    $("play-btn").onclick = function () {
+      homeScreen.classList.remove("active");
+      gameScreen.classList.add("active");
       startRound();
     };
 
-    $('btn-home').onclick = function () {
-      clearPendingTimers();
+    $("btn-home").onclick = function () {
+      clearRoundTimers();
       AudioAPI.stopSpeech();
-      locked = false;
-      gameScreen.classList.remove('active');
-      homeScreen.classList.add('active');
+      gameScreen.classList.remove("active");
+      homeScreen.classList.add("active");
       updateHUD();
     };
 
-    $('btn-mode-switch').onclick = function () { openModal('mode-modal'); };
-    $('home-trans-toggle').onclick = toggleTranslation;
-    $('btn-trans-toggle').onclick = toggleTranslation;
-    $('home-accent-toggle').onclick = toggleAccent;
-    $('btn-accent').onclick = toggleAccent;
+    $("btn-mode-switch").onclick = function () { openModal("mode-modal"); };
+    $("home-trans-toggle").onclick = toggleTranslation;
+    $("btn-trans-toggle").onclick = toggleTranslation;
+    $("home-accent-toggle").onclick = toggleAccent;
+    $("btn-accent").onclick = toggleAccent;
 
-    $('btn-sound').onclick = function () {
+    $("btn-sound").onclick = function () {
       state.settings.soundOn = !state.settings.soundOn;
       if (!state.settings.soundOn) AudioAPI.stopSpeech();
       StorageAPI.save(state);
       updateHUD();
     };
 
-    $('center-trigger').onclick = function () {
-      if (currentWord) AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn);
+    $("center-trigger").onclick = function () {
+      if (currentWord) AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn, true);
     };
-    $('spell-audio-btn').onclick = function () {
-      if (currentWord) AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn);
+    $("spell-audio-btn").onclick = function () {
+      if (currentWord) AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn, true);
     };
 
     peekBtn.onclick = function () { peekCurrent = true; updateTranslationDisplay(); };
-    $('spell-peek-btn').onclick = function () { peekCurrent = true; updateTranslationDisplay(); };
+    $("spell-peek-btn").onclick = function () { peekCurrent = true; updateTranslationDisplay(); };
 
-    document.querySelectorAll('.quad').forEach(function (b) {
-      b.addEventListener('click', function () { handleChoice(Number(b.dataset.index)); });
+    document.querySelectorAll(".quad").forEach(function (b) {
+      b.addEventListener("click", function () { handleChoice(Number(b.dataset.index)); });
     });
 
-    document.querySelectorAll('.mode-card').forEach(function (b) {
+    document.querySelectorAll(".mode-card").forEach(function (b) {
       b.onclick = function () {
-        state.settings.mode = b.dataset.mode;
+        const nextMode = b.dataset.mode;
+        const changed = state.settings.mode !== nextMode;
+        state.settings.mode = nextMode;
         StorageAPI.save(state);
         closeModals();
-        startRound();
+        updateHUD();
+        if (changed && gameScreen.classList.contains("active")) startRound();
       };
     });
 
-    $('spell-clear').onclick = function () {
+    $("spell-clear").onclick = function () {
       if (locked || !currentWord) return;
-      if (spellResetTimer) { clearTimeout(spellResetTimer); spellResetTimer = null; }
-      resetSpellSlots();
+      spellTiles.forEach(function (t) { t.used = false; });
+      resetSpellArrays();
       renderSpell();
     };
 
-    $('spell-hint').onclick = function () {
+    $("spell-hint").onclick = function () {
       if (locked || !currentWord) return;
-      const idx = firstEmptySlotIndex();
+      const idx = spellAnswer.indexOf("");
       if (idx === -1) return;
       const need = currentWord.en[idx].toLowerCase();
-      let tile = spellTiles.find(function (t) { return !t.used && t.ch === need; });
-      if (!tile) {
-        const wrongIdx = spellSlots.findIndex(function (s, sIdx) {
-          return s.isLetter && s.ch === need && s.ch !== currentWord.en[sIdx].toLowerCase();
-        });
-        if (wrongIdx !== -1) {
-          removeSpellChar(wrongIdx);
-          tile = spellTiles.find(function (t) { return !t.used && t.ch === need; });
-        }
+      const tile = spellTiles.find(function (t) { return !t.used && t.ch === need; });
+      if (tile) {
+        usedHintThisRound = true;
+        pickSpellTile(tile.id);
       }
-      if (tile) pickSpellTile(tile.id);
     };
 
-    $('spell-skip').onclick = function () {
+    $("spell-skip").onclick = function () {
       if (!locked) startRound();
     };
 
-    $('btn-reset-progress').onclick = function () {
-      if (confirm('هل تريد مسح جميع النقاط والتقدّم؟')) {
-        clearPendingTimers();
+    $("btn-reset-progress").onclick = function () {
+      if (confirm("هل تريد مسح جميع النقاط والتقدّم؟")) {
+        clearRoundTimers();
         AudioAPI.stopSpeech();
         state = StorageAPI.reset();
-        roundCount = 0;
-        currentWord = null;
-        locked = false;
         closeModals();
         updateHUD();
-        if (gameScreen.classList.contains('active')) startRound();
+        if (gameScreen.classList.contains("active")) startRound();
       }
     };
 
-    document.querySelectorAll('[data-open]').forEach(function (el) {
-      el.addEventListener('click', function () { openModal(el.dataset.open); });
+    document.querySelectorAll("[data-open]").forEach(function (el) {
+      el.addEventListener("click", function () { openModal(el.dataset.open); });
     });
-    document.querySelectorAll('[data-close]').forEach(function (el) {
-      el.addEventListener('click', closeModals);
+    document.querySelectorAll("[data-close]").forEach(function (el) {
+      el.addEventListener("click", closeModals);
     });
-    document.querySelectorAll('.modal').forEach(function (m) {
-      m.addEventListener('click', function (e) { if (e.target === m) closeModals(); });
+    document.querySelectorAll(".modal").forEach(function (m) {
+      m.addEventListener("click", function (e) { if (e.target === m) closeModals(); });
     });
 
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') { closeModals(); return; }
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { closeModals(); return; }
       if (e.ctrlKey || e.metaKey || e.altKey) return;
-      if (isAnyModalOpen() || !gameScreen.classList.contains('active')) return;
-      const k = e.key.toLowerCase();
+      if (!gameScreen.classList.contains("active") || isAnyModalOpen() || !currentWord) return;
 
-      if (roundMode === 'spell' && !locked && currentWord) {
-        if (e.key === 'Backspace') { e.preventDefault(); removeLastSpellChar(); return; }
+      const k = e.key.toLowerCase();
+      if (roundMode === "spell") {
+        if (e.key === " ") {
+          e.preventDefault();
+          AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn, true);
+          return;
+        }
+        if (locked) return;
+        if (e.key === "Backspace") { e.preventDefault(); removeLastSpellChar(); return; }
         if (/^[a-z]$/.test(k)) {
           const tile = spellTiles.find(function (t) { return !t.used && t.ch === k; });
           if (tile) pickSpellTile(tile.id);
           return;
         }
+        return;
       }
 
-      if (['1', '2', '3', '4'].indexOf(e.key) !== -1) handleChoice(Number(e.key) - 1);
-      else if (k === 'r' && currentWord) AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn);
-      else if (k === 't') toggleTranslation();
-      else if (k === 'p') { peekCurrent = true; updateTranslationDisplay(); }
+      if (["1", "2", "3", "4"].indexOf(e.key) !== -1) handleChoice(Number(e.key) - 1);
+      else if (k === "r") AudioAPI.speak(currentWord.en, state.settings.accent, state.settings.soundOn, true);
+      else if (k === "t") toggleTranslation();
+      else if (k === "p" && !roundUsesArabicQuads && currentWord.hasVisual) {
+        peekCurrent = true;
+        updateTranslationDisplay();
+      }
     });
 
     updateHUD();
